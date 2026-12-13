@@ -865,9 +865,9 @@
   },
   {
     "topic-title": "Binary Search",
-    "subtopic-title": "Step 4.2: BS on Answers",
-    "question-name": "Capacity to Ship Packages within D \u2026",
-    "question-id": "cpcitytshippckgswithinddys",
+    "subtopic-title": "On Answers",
+    "question-name": "Capacity to Ship Packages Within D Days",
+    "question-id": "practice-161",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/capacity-to-ship-packages-within-d-days/1",
     "question-lc": "https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/",
     "question-cn": "https://www.codingninjas.com/codestudio/problems/capacity-to-ship-packages-within-d-days_1229379"
@@ -882,10 +882,10 @@
     "question-cn": "https://www.codingninjas.com/codestudio/problems/kth-missing-element_893215"
   },
   {
-    "topic-title": "Step 4: Binary Search [1D, 2D Arrays, Search Space]",
-    "subtopic-title": "Step 4.2: BS on Answers",
+    "topic-title": "Binary Search",
+    "subtopic-title": "FAQs",
     "question-name": "Aggressive Cows",
-    "question-id": "ggrssivcws",
+    "question-id": "practice-73",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/aggressive-cows/0",
     "question-lc": "https://www.spoj.com/problems/AGGRCOW/",
     "question-cn": "https://www.codingninjas.com/codestudio/problems/aggressive-cows_1082559"
@@ -900,37 +900,37 @@
     "question-cn": "https://www.codingninjas.com/codestudio/problems/allocate-books_1090540"
   },
   {
-    "topic-title": "Step 4: Binary Search [1D, 2D Arrays, Search Space]",
-    "subtopic-title": "Step 4.2: BS on Answers",
-    "question-name": "Split array - Largest Sum",
-    "question-id": "splitrrylrgstsm",
+    "topic-title": "Binary Search",
+    "subtopic-title": "FAQs",
+    "question-name": "Split array - largest sum",
+    "question-id": "practice-79",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/split-array-largest-sum--141634/1",
     "question-lc": "https://leetcode.com/problems/split-array-largest-sum/",
     "question-cn": "https://www.codingninjas.com/codestudio/problems/largest-subarray-sum-minimized_7461751"
   },
   {
-    "topic-title": "Step 4: Binary Search [1D, 2D Arrays, Search Space]",
-    "subtopic-title": "Step 4.2: BS on Answers",
-    "question-name": "Painter's partition",
-    "question-id": "painterspartition",
+    "topic-title": "Binary Search",
+    "subtopic-title": "On Answers",
+    "question-name": "Painter's Partition",
+    "question-id": "practice-805",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/the-painters-partition-problem1535/1",
-    "question-lc": "",
+    "question-lc": "https://leetcode.com/problems/split-array-largest-sum/",
     "question-cn": "https://www.codingninjas.com/studio/problems/painter-s-partition-problem_1089557"
   },
   {
-    "topic-title": "Step 4: Binary Search [1D, 2D Arrays, Search Space]",
-    "subtopic-title": "Step 4.2: BS on Answers",
-    "question-name": "Minimize Max Distance to Gas Statio\u2026",
-    "question-id": "minimizmxdistnctgssttin",
+    "topic-title": "Binary Search",
+    "subtopic-title": "FAQs",
+    "question-name": "Minimize Max Distance to Gas Station",
+    "question-id": "practice-78",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/minimize-max-distance-to-gas-station/1",
     "question-lc": "https://leetcode.com/problems/minimize-max-distance-to-gas-station/",
     "question-cn": "https://www.codingninjas.com/codestudio/problems/minimise-max-distance_7541449"
   },
   {
     "topic-title": "Binary Search",
-    "subtopic-title": "Step 4.2: BS on Answers",
+    "subtopic-title": "FAQs",
     "question-name": "Median of 2 sorted arrays",
-    "question-id": "mdinf2srtdrrys",
+    "question-id": "practice-77",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/median-of-2-sorted-arrays-of-different-sizes/1",
     "question-lc": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
     "question-cn": "https://www.codingninjas.com/codestudio/problems/median-of-two-sorted-arrays_985294"
@@ -1107,19 +1107,19 @@
     "question-cn": ""
   },
   {
-    "topic-title": "Step 5: Strings [Basic and Medium]",
-    "subtopic-title": "Step 5.2: Medium String Problems",
-    "question-name": "Sum of Beauty of all substring",
-    "question-id": "smfbtyfllsbstring",
+    "topic-title": "Strings (Basic and Medium)",
+    "subtopic-title": "Substring Problems",
+    "question-name": "Sum of Beauty of All Substrings",
+    "question-id": "practice-993",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/sum-of-beauty-of-all-substrings-1662962118/1",
     "question-lc": "https://leetcode.com/problems/sum-of-beauty-of-all-substrings/",
     "question-cn": "https://www.codingninjas.com/studio/problems/sum-of-beauty-of-all-substrings_8143656"
   },
   {
-    "topic-title": "Step 5: Strings [Basic and Medium]",
-    "subtopic-title": "Step 5.2: Medium String Problems",
-    "question-name": "Reverse Every Word in A String",
-    "question-id": "rvrsvrywrdinstring",
+    "topic-title": "Strings (Advanced Algo)",
+    "subtopic-title": "Medium Problems",
+    "question-name": "Reverse every word in a string",
+    "question-id": "practice-984",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/reverse-each-word-in-a-given-string1001/1",
     "question-lc": "https://leetcode.com/problems/reverse-words-in-a-string/",
     "question-cn": "https://www.codingninjas.com/codestudio/problems/reverse-words_7037425"
@@ -3908,19 +3908,19 @@
     "question-cn": "https://www.codingninjas.com/codestudio/problems/burst-balloons_628471"
   },
   {
-    "topic-title": "Step 16: Dynamic Programming [Patterns and Problems]",
-    "subtopic-title": "Step 16.8: MCM DP | Partition DP",
-    "question-name": "Evaluate Boolean Expression to True\u2026",
-    "question-id": "vltblnxprssinttrdp52",
+    "topic-title": "Dynamic Programming",
+    "subtopic-title": "MCM DP",
+    "question-name": "Different Ways to Evaluate a Boolean Expression",
+    "question-id": "practice-276",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/boolean-parenthesization5610/1",
     "question-lc": "https://leetcode.com/problems/parsing-a-boolean-expression/",
     "question-cn": "https://www.codingninjas.com/studio/problems/boolean-evaluation_1214650"
   },
   {
-    "topic-title": "Step 16: Dynamic Programming [Patterns and Problems]",
-    "subtopic-title": "Step 16.8: MCM DP | Partition DP",
-    "question-name": "Palindrome Partitioning - II|(DP-53\u2026",
-    "question-id": "plindrmprtitiningiidp53",
+    "topic-title": "Dynamic Programming",
+    "subtopic-title": "MCM DP",
+    "question-name": "Palindrome partitioning II",
+    "question-id": "practice-329",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/palindromic-patitioning4845/1",
     "question-lc": "https://leetcode.com/problems/palindrome-partitioning-ii/",
     "question-cn": "https://www.codingninjas.com/studio/problems/palindrome-partitioning-ll_873266"
