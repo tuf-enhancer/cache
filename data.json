@@ -1287,10 +1287,10 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/delete-kth-node-from-end_799912"
   },
   {
-    "topic-title": "Step 6: Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
-    "subtopic-title": "Step 6.3: Medium Problems of LL",
-    "question-name": "Delete the middle node of LL",
-    "question-id": "dltthmiddlndfll",
+    "topic-title": "Linked-List",
+    "subtopic-title": "FAQs (Medium)",
+    "question-name": "Delete the middle node in LL",
+    "question-id": "practice-619",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/delete-middle-of-linked-list/1",
     "question-lc": "https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/",
     "question-cn": "https://www.codingninjas.com/studio/problems/delete-middle-node_763267"
@@ -1411,15 +1411,6 @@
     "question-gfg": "https://practice.geeksforgeeks.org/problems/clone-a-linked-list-with-next-and-random-pointer/1",
     "question-lc": "https://leetcode.com/problems/copy-list-with-random-pointer/",
     "question-cn": "https://www.codingninjas.com/studio/problems/clone-a-linked-list-with-random-pointers_983604"
-  },
-  {
-    "topic-title": "Step 7: Recursion [PatternWise]",
-    "subtopic-title": "Step 7.1: Get a Strong Hold",
-    "question-name": "Recursive Implementation of atoi()",
-    "question-id": "rcrsivimplmnttinfti",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/implement-atoi/1",
-    "question-lc": "https://leetcode.com/problems/string-to-integer-atoi/",
-    "question-cn": "https://www.codingninjas.com/studio/problems/implement-atoi-function_981270"
   },
   {
     "topic-title": "Recursion",
@@ -3872,46 +3863,37 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/longest-bitonic-sequence_1062688"
   },
   {
-    "topic-title": "Step 16: Dynamic Programming [Patterns and Problems]",
-    "subtopic-title": "Step 16.7: DP on LIS",
-    "question-name": "Number of Longest Increasing Subseq\u2026",
-    "question-id": "nmbrflngstincrsingsbsqncsdp47",
+    "topic-title": "Dynamic Programming",
+    "subtopic-title": "LIS",
+    "question-name": "Number of Longest Increasing Subsequences",
+    "question-id": "practice-780",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/number-of-longest-increasing-subsequence/1",
     "question-lc": "https://leetcode.com/problems/number-of-longest-increasing-subsequence/",
     "question-cn": "https://www.codingninjas.com/studio/problems/number-of-longest-increasing-subsequence_3751627"
   },
   {
-    "topic-title": "Step 16: Dynamic Programming [Patterns and Problems]",
-    "subtopic-title": "Step 16.8: MCM DP | Partition DP",
-    "question-name": "Matrix Chain Multiplication|(DP-48)",
-    "question-id": "mtrixchinmltiplictindp48",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/matrix-chain-multiplication0303/1",
+    "topic-title": "Dynamic Programming",
+    "subtopic-title": "MCM DP",
+    "question-name": "Matrix chain multiplication",
+    "question-id": "practice-327",
+    "question-gfg": "https://www.geeksforgeeks.org/problems/matrix-chain-multiplication0303/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/matrix-chain-multiplication_624880"
   },
   {
-    "topic-title": "Step 16: Dynamic Programming [Patterns and Problems]",
-    "subtopic-title": "Step 16.8: MCM DP | Partition DP",
-    "question-name": "Matrix Chain Multiplication | Botto\u2026",
-    "question-id": "mtrixchinmltiplictinbttmpdp49",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/matrix-chain-multiplication0303/1",
-    "question-lc": "",
-    "question-cn": "https://www.codingninjas.com/studio/problems/matrix-chain-multiplication_624880"
-  },
-  {
-    "topic-title": "Step 16: Dynamic Programming [Patterns and Problems]",
-    "subtopic-title": "Step 16.8: MCM DP | Partition DP",
-    "question-name": "Minimum Cost to Cut the Stick|(DP-5\u2026",
-    "question-id": "minimmcsttctthstickdp50",
+    "topic-title": "Dynamic Programming",
+    "subtopic-title": "MCM DP",
+    "question-name": "Minimum cost to cut the stick",
+    "question-id": "practice-328",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/rod-cutting0840/1",
     "question-lc": "https://leetcode.com/problems/minimum-cost-to-cut-a-stick/",
     "question-cn": "https://www.codingninjas.com/studio/problems/rod-cutting-problem_800284"
   },
   {
-    "topic-title": "Step 16: Dynamic Programming [Patterns and Problems]",
-    "subtopic-title": "Step 16.8: MCM DP | Partition DP",
-    "question-name": "Burst Balloons|(DP-51)",
-    "question-id": "brstbllnsdp51",
+    "topic-title": "Dynamic Programming",
+    "subtopic-title": "MCM DP",
+    "question-name": "Burst balloons",
+    "question-id": "practice-326",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/burst-balloons/1",
     "question-lc": "https://leetcode.com/problems/burst-balloons/",
     "question-cn": "https://www.codingninjas.com/codestudio/problems/burst-balloons_628471"
@@ -3953,10 +3935,10 @@
     "question-cn": ""
   },
   {
-    "topic-title": "Step 16: Dynamic Programming [Patterns and Problems]",
-    "subtopic-title": "Step 16.9: DP on Squares",
-    "question-name": "Count Square Submatrices with All O\u2026",
-    "question-id": "cntsqrsbmtricswithllnsdp56",
+    "topic-title": "Dynamic Programming",
+    "subtopic-title": "DP on grids",
+    "question-name": "Count Square Submatrices with All Ones",
+    "question-id": "practice-19360",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/count-square-submatrices-with-all-ones/1",
     "question-lc": "https://leetcode.com/problems/count-square-submatrices-with-all-ones/",
     "question-cn": ""
@@ -4097,12 +4079,12 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/longest-prefix-which-is-suffix_3146849"
   },
   {
-    "topic-title": "Step 18: Strings",
-    "subtopic-title": "Step 18.1: Hard Problems",
-    "question-name": "Count palindromic subsequence in gi\u2026",
-    "question-id": "cntplindrmicsbsqncingivnstring",
+    "topic-title": "Dynamic Programming",
+    "subtopic-title": "DP on Strings",
+    "question-name": "Count Palindromic Subsequences",
+    "question-id": "practice-231",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/count-palindromic-subsequences/1",
-    "question-lc": "",
+    "question-lc": "https://leetcode.com/problems/count-palindromic-subsequences/",
     "question-cn": "https://www.codingninjas.com/studio/problems/count-palindromic-subsequences_1062696"
   },
   {
