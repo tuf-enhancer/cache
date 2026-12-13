@@ -1413,19 +1413,19 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/implement-atoi-function_981270"
   },
   {
-    "topic-title": "Step 7: Recursion [PatternWise]",
-    "subtopic-title": "Step 7.1: Get a Strong Hold",
-    "question-name": "Pow(x, n)",
-    "question-id": "pwxn",
+    "topic-title": "Recursion",
+    "subtopic-title": "Implementation Problems",
+    "question-name": "Pow(x,n)",
+    "question-id": "practice-877",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/power-of-numbers-1587115620/1",
     "question-lc": "https://leetcode.com/problems/powx-n/",
     "question-cn": "https://www.codingninjas.com/studio/problems/find-x-raised-to-power-n-_626560"
   },
   {
-    "topic-title": "Step 7: Recursion [PatternWise]",
-    "subtopic-title": "Step 7.1: Get a Strong Hold",
-    "question-name": "Count Good numbers",
-    "question-id": "cntgdnmbrs",
+    "topic-title": "Recursion",
+    "subtopic-title": "Implementation Problems",
+    "question-name": "Count Good Numbers",
+    "question-id": "practice-222",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/count-good-numbers/1",
     "question-lc": "https://leetcode.com/problems/count-good-numbers/",
     "question-cn": "https://www.codingninjas.com/studio/problems/good-numbers_625508"
@@ -1449,10 +1449,10 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/reverse-stack-using-recursion_631875"
   },
   {
-    "topic-title": "Step 7: Recursion [PatternWise]",
-    "subtopic-title": "Step 7.2: Subsequences Pattern",
-    "question-name": "Generate all binary strings",
-    "question-id": "gnrtllbinrystrings",
+    "topic-title": "Recursion",
+    "subtopic-title": "Subsequence Pattern Problems",
+    "question-name": "Generate Binary Strings Without Consecutive 1s",
+    "question-id": "practice-493",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/generate-all-binary-strings/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/-binary-strings-with-no-consecutive-1s._893001"
@@ -1467,37 +1467,37 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/generate-all-parenthesis_920445"
   },
   {
-    "topic-title": "Step 7: Recursion [PatternWise]",
-    "subtopic-title": "Step 7.2: Subsequences Pattern",
-    "question-name": "Print all subsequences/Power Set",
-    "question-id": "printllsbsqncspwrst",
+    "topic-title": "Recursion",
+    "subtopic-title": "Implementation Problems",
+    "question-name": "Power Set",
+    "question-id": "practice-878",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/power-set4302/1",
     "question-lc": "https://leetcode.com/problems/subsets/",
     "question-cn": "https://www.codingninjas.com/studio/problems/print-subsequences_8416366"
   },
   {
-    "topic-title": "Step 7: Recursion [PatternWise]",
-    "subtopic-title": "Step 7.2: Subsequences Pattern",
-    "question-name": "Learn All Patterns of Subsequences \u00e2\u20ac\u00a6",
-    "question-id": "lrnllpttrnsfsbsqncsthry",
+    "topic-title": "Recursion",
+    "subtopic-title": "Subsequence Pattern Problems",
+    "question-name": "Learn All Patterns of Subsequences (Theory)",
+    "question-id": "practice-2400",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/string-subsequence-game5515/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/codestudio/problems/more-subsequence_8842355"
   },
   {
-    "topic-title": "Step 7: Recursion [PatternWise]",
-    "subtopic-title": "Step 7.2: Subsequences Pattern",
+    "topic-title": "Recursion",
+    "subtopic-title": "Subsequence Pattern Problems",
     "question-name": "Count all subsequences with sum K",
-    "question-id": "cntllsbsqncswithsmk",
+    "question-id": "practice-880",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/check-if-there-exists-a-subsequence-with-sum-k/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/subarrays-with-sum-%E2%80%98k'_6922076"
   },
   {
-    "topic-title": "Step 7: Recursion [PatternWise]",
-    "subtopic-title": "Step 7.2: Subsequences Pattern",
-    "question-name": "Check if there exists a subsequence\u00e2\u20ac\u00a6",
-    "question-id": "chckifthrxistssbsqncwithsmk",
+    "topic-title": "Recursion",
+    "subtopic-title": "Subsequence Pattern Problems",
+    "question-name": "Check if there exists a subsequence with sum K",
+    "question-id": "practice-879",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/check-if-there-exists-a-subsequence-with-sum-k/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/subset-sum_630213"
@@ -1593,19 +1593,19 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/rat-in-a-maze-_8842357"
   },
   {
-    "topic-title": "Step 7: Recursion [PatternWise]",
-    "subtopic-title": "Step 7.3: Trying out all Combos / Hard",
+    "topic-title": "Dynamic Programming",
+    "subtopic-title": "DP on Strings",
     "question-name": "Word Break",
-    "question-id": "wrdbrk",
+    "question-id": "practice-4",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/word-break1352/1",
     "question-lc": "https://leetcode.com/problems/word-break/",
     "question-cn": "https://www.codingninjas.com/studio/problems/word-break-1_758963"
   },
   {
-    "topic-title": "Step 7: Recursion [PatternWise]",
-    "subtopic-title": "Step 7.3: Trying out all Combos / Hard",
+    "topic-title": "Recursion",
+    "subtopic-title": "FAQs (Hard)",
     "question-name": "M Coloring Problem",
-    "question-id": "mclringprblm",
+    "question-id": "practice-869",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/m-coloring-problem-1587115620/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/m-coloring-problem_981273"
