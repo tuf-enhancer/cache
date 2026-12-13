@@ -2819,28 +2819,28 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/flatten-binary-tree-to-linked-list_1112615"
   },
   {
-    "topic-title": "Step 14: Binary Search Trees [Concept and Problems]",
-    "subtopic-title": "Step 14.1: Concepts",
-    "question-name": "Introduction to Binary Search Tree",
-    "question-id": "intrdctintbinrysrchtr",
+    "topic-title": "Binary Search Trees",
+    "subtopic-title": "Theory and Basics",
+    "question-name": "Introduction to BST",
+    "question-id": "practice-1153",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/binary-search-trees/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/binary-search-trees_8160443"
   },
   {
-    "topic-title": "Step 14: Binary Search Trees [Concept and Problems]",
-    "subtopic-title": "Step 14.1: Concepts",
-    "question-name": "Search in a Binary Search Tree",
-    "question-id": "srchinbinrysrchtr",
+    "topic-title": "Binary Search Trees",
+    "subtopic-title": "Theory and Basics",
+    "question-name": "Search in BST",
+    "question-id": "practice-108",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/search-a-node-in-bst/1",
     "question-lc": "https://leetcode.com/problems/search-in-a-binary-search-tree/",
     "question-cn": "https://www.codingninjas.com/studio/problems/search-in-bst_1402878"
   },
   {
-    "topic-title": "Step 14: Binary Search Trees [Concept and Problems]",
-    "subtopic-title": "Step 14.1: Concepts",
-    "question-name": "Find Min/Max in BST",
-    "question-id": "findminmxinbst",
+    "topic-title": "Binary Search Trees",
+    "subtopic-title": "Theory and Basics",
+    "question-name": "Minimum and Maximum in BST",
+    "question-id": "practice-19365",
     "question-gfg": "https://www.geeksforgeeks.org/problems/minimum-element-in-bst/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/minimum-element-in-bst_8160462"
@@ -2873,10 +2873,10 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/insert-into-a-binary-search-tree_1279913"
   },
   {
-    "topic-title": "Step 14: Binary Search Trees [Concept and Problems]",
-    "subtopic-title": "Step 14.2: Practice Problems",
-    "question-name": "Delete a Node in Binary Search Tree",
-    "question-id": "dltndinbinrysrchtr",
+    "topic-title": "Binary Search Trees",
+    "subtopic-title": "Medium",
+    "question-name": "Delete a node in BST",
+    "question-id": "practice-102",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/delete-a-node-from-bst/1",
     "question-lc": "https://leetcode.com/problems/delete-node-in-a-bst/",
     "question-cn": "https://www.codingninjas.com/studio/problems/delete-node-in-bst_920381"
@@ -2900,28 +2900,28 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/check-bst_5975"
   },
   {
-    "topic-title": "Step 14: Binary Search Trees [Concept and Problems]",
-    "subtopic-title": "Step 14.2: Practice Problems",
-    "question-name": "LCA in Binary Search Tree",
-    "question-id": "lcinbinrysrchtr",
+    "topic-title": "Binary Search Trees",
+    "subtopic-title": "Medium",
+    "question-name": "LCA in BST",
+    "question-id": "practice-106",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/lowest-common-ancestor-in-a-bst/1",
     "question-lc": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/",
     "question-cn": "https://www.codingninjas.com/studio/problems/lca-in-a-bst_981280"
   },
   {
-    "topic-title": "Step 14: Binary Search Trees [Concept and Problems]",
-    "subtopic-title": "Step 14.2: Practice Problems",
-    "question-name": "Construct a BST from a preorder tra\u2026",
-    "question-id": "cnstrctbstfrmprrdrtrvrsl",
+    "topic-title": "Binary Search Trees",
+    "subtopic-title": "Medium",
+    "question-name": "Construct a BST from a preorder traversal",
+    "question-id": "practice-101",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/preorder-traversal-and-bst4006/1",
     "question-lc": "https://leetcode.com/problems/construct-binary-search-tree-from-preorder-traversal/",
     "question-cn": "https://www.codingninjas.com/studio/problems/construct-bst-from-preorder-traversal_2689307"
   },
   {
-    "topic-title": "Step 14: Binary Search Trees [Concept and Problems]",
-    "subtopic-title": "Step 14.2: Practice Problems",
-    "question-name": "Inorder Successor/Predecessor in BS\u2026",
-    "question-id": "inrdrsccssrprdcssrinbst",
+    "topic-title": "Binary Search Trees",
+    "subtopic-title": "Medium",
+    "question-name": "Inorder successor and predecessor in BST",
+    "question-id": "practice-103",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/predecessor-and-successor/1",
     "question-lc": "https://leetcode.com/problems/inorder-successor-in-bst/",
     "question-cn": "https://www.codingninjas.com/studio/problems/predecessor-and-successor-in-bst_893049"
@@ -2936,30 +2936,30 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/merge-two-bsts_920474"
   },
   {
-    "topic-title": "Step 14: Binary Search Trees [Concept and Problems]",
-    "subtopic-title": "Step 14.2: Practice Problems",
-    "question-name": "Two Sum In BST | Check if there exi\u2026",
-    "question-id": "twsminbstchckifthrxistspirwithsmk",
+    "topic-title": "Binary Search Trees",
+    "subtopic-title": "FAQs",
+    "question-name": "Two sum in BST",
+    "question-id": "practice-99",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/find-a-pair-with-given-target-in-bst/1",
     "question-lc": "https://leetcode.com/problems/two-sum-iv-input-is-a-bst/",
     "question-cn": "https://www.codingninjas.com/studio/problems/pair-sum-in-bst._920493"
   },
   {
-    "topic-title": "Step 14: Binary Search Trees [Concept and Problems]",
-    "subtopic-title": "Step 14.2: Practice Problems",
-    "question-name": "Recover BST | Correct BST with two \u2026",
-    "question-id": "rcvrbstcrrctbstwithtwndsswppd",
+    "topic-title": "Binary Search Trees",
+    "subtopic-title": "FAQs",
+    "question-name": "Correct BST with two nodes swapped",
+    "question-id": "practice-97",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/fixed-two-nodes-of-a-bst/1",
     "question-lc": "https://leetcode.com/problems/recover-binary-search-tree/",
     "question-cn": "https://www.codingninjas.com/studio/problems/fix-bst_873137"
   },
   {
-    "topic-title": "Step 14: Binary Search Trees [Concept and Problems]",
-    "subtopic-title": "Step 14.2: Practice Problems",
+    "topic-title": "Binary Search Trees",
+    "subtopic-title": "FAQs",
     "question-name": "Largest BST in Binary Tree",
-    "question-id": "lrgstbstinbinrytr",
+    "question-id": "practice-98",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/largest-bst/1",
-    "question-lc": "",
+    "question-lc": "https://leetcode.com/problems/largest-bst-subtree/",
     "question-cn": "https://www.codingninjas.com/studio/problems/size-of-largest-bst-in-binary-tree_893103"
   },
   {
@@ -3116,37 +3116,37 @@
     "question-cn": "https://www.codingninjas.com/codestudio/problems/shortest-transition-paths_8391015"
   },
   {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.2: Problems on BFS/DFS",
-    "question-name": "Number of Distinct Islands [dfs mul\u2026",
-    "question-id": "nmbrfdistinctislndsdfsmltisrc",
+    "topic-title": "Graphs",
+    "subtopic-title": "Traversal Problems",
+    "question-name": "Number of distinct islands",
+    "question-id": "practice-532",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/number-of-distinct-islands/1",
-    "question-lc": "https://leetcode.com/problems/number-of-distinct-islands-ii/",
+    "question-lc": "https://leetcode.com/problems/number-of-distinct-islands/",
     "question-cn": "https://www.codingninjas.com/studio/problems/distinct-islands_630460"
   },
   {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.2: Problems on BFS/DFS",
-    "question-name": "Bipartite Graph (DFS)",
-    "question-id": "biprtitgrphdfs",
+    "topic-title": "Graphs",
+    "subtopic-title": "Cycles",
+    "question-name": "Bipartite graph",
+    "question-id": "practice-499",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/bipartite-graph/1",
     "question-lc": "https://leetcode.com/problems/is-graph-bipartite/",
     "question-cn": "https://www.codingninjas.com/studio/problems/check-bipartite-graph-_920551"
   },
   {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.2: Problems on BFS/DFS",
-    "question-name": "Cycle Detection in Directed Graph (\u2026",
-    "question-id": "cycldtctinindirctdgrphdfs",
+    "topic-title": "Graphs",
+    "subtopic-title": "Cycles",
+    "question-name": "Detect a cycle in a directed graph",
+    "question-id": "practice-500",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1",
-    "question-lc": "https://leetcode.com/problems/course-schedule-ii/discuss/293048/detecting-cycle-in-directed-graph-problem",
+    "question-lc": "https://leetcode.com/problems/course-schedule-ii/",
     "question-cn": "https://www.codingninjas.com/studio/problems/detect-cycle-in-a-directed-graph-_920545"
   },
   {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.3: Topo Sort and Problems",
-    "question-name": "Topo Sort",
-    "question-id": "tpsrt",
+    "topic-title": "Graphs",
+    "subtopic-title": "Cycles",
+    "question-name": "Topological sort or Kahn's algorithm",
+    "question-id": "practice-502",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/topological-sort/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/topological-sorting_973003"
@@ -3188,47 +3188,47 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/course-schedule-ii_1069243"
   },
   {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.3: Topo Sort and Problems",
+    "topic-title": "Graphs",
+    "subtopic-title": "Hard Problems",
     "question-name": "Find eventual safe states",
-    "question-id": "findvntlsfstts",
+    "question-id": "practice-506",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/eventual-safe-states/1",
     "question-lc": "https://leetcode.com/problems/find-eventual-safe-states/",
     "question-cn": "https://www.codingninjas.com/studio/problems/safe-nodes-in-the-graph_1376703"
   },
   {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.3: Topo Sort and Problems",
-    "question-name": "Alien dictionary",
-    "question-id": "lindictinry",
+    "topic-title": "Graphs",
+    "subtopic-title": "Hard Problems",
+    "question-name": "Alien Dictionary",
+    "question-id": "practice-503",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/alien-dictionary/1",
-    "question-lc": "https://leetcode.com/problems/alien-dictionary/solution/",
+    "question-lc": "https://leetcode.com/problems/alien-dictionary/",
     "question-cn": "https://www.codingninjas.com/studio/problems/alien-dictionary_630423"
   },
   {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.4: Shortest Path Algorithms and Problems",
-    "question-name": "Shortest Path in UG with unit weigh\u2026",
-    "question-id": "shrtstpthingwithnitwights",
+    "topic-title": "Graphs",
+    "subtopic-title": "Hard Problems",
+    "question-name": "Shortest path in undirected graph with unit weights",
+    "question-id": "practice-508",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/shortest-path-in-undirected-graph-having-unit-distance/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/codestudio/problems/single-source-shortest-path_8416371"
   },
   {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.4: Shortest Path Algorithms and Problems",
-    "question-name": "Shortest Path in DAG",
-    "question-id": "shrtstpthindg",
+    "topic-title": "Graphs",
+    "subtopic-title": "Hard Problems",
+    "question-name": "Shortest path in DAG",
+    "question-id": "practice-507",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/shortest-path-in-undirected-graph/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/codestudio/problems/shortest-path-in-dag_8381897"
   },
   {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.4: Shortest Path Algorithms and Problems",
-    "question-name": "Djisktra's Algorithm",
-    "question-id": "djisktrslgrithm",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/implementing-dijkstra-set-1-adjacency-matrix/1",
+    "topic-title": "Graphs",
+    "subtopic-title": "Shortest Path Algorithms",
+    "question-name": "Dijkstra's algorithm",
+    "question-id": "practice-520",
+    "question-gfg": "https://www.geeksforgeeks.org/problems/implementing-dijkstra-set-1-adjacency-matrix/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/dijkstra's-shortest-path_985358"
   },
@@ -3269,10 +3269,10 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/saving-money_1171195"
   },
   {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.4: Shortest Path Algorithms and Problems",
-    "question-name": "Network Delay time",
-    "question-id": "ntwrkdlytim",
+    "topic-title": "Graphs",
+    "subtopic-title": "Shortest Path Algorithms",
+    "question-name": "Network Delay Time",
+    "question-id": "practice-764",
     "question-gfg": "https://www.geeksforgeeks.org/delays-in-computer-network/",
     "question-lc": "https://leetcode.com/problems/network-delay-time/",
     "question-cn": "https://www.codingninjas.com/studio/problems/network-delay-time_1382215"
@@ -3296,10 +3296,10 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/minimum-operations_8360665"
   },
   {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.4: Shortest Path Algorithms and Problems",
-    "question-name": "Bellman Ford Algorithm",
-    "question-id": "bllmnfrdlgrithm",
+    "topic-title": "Graphs",
+    "subtopic-title": "Shortest Path Algorithms",
+    "question-name": "Bellman ford algorithm",
+    "question-id": "practice-518",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/distance-from-the-source-bellman-ford-algorithm/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/bellman-ford_2041977"
