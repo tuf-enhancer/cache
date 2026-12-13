@@ -108,10 +108,10 @@
     "question-cn": ""
   },
   {
-    "topic-title": "Step 1: Learn the basics",
-    "subtopic-title": "Step 1.4: Know Basic Maths",
-    "question-name": "Count Digits",
-    "question-id": "cntdigits",
+    "topic-title": "Beginner Problems",
+    "subtopic-title": "Basic Maths",
+    "question-name": "Count all Digits of a Number",
+    "question-id": "practice-367",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/count-digits5716/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/codestudio/problems/count-digits_8416387"
@@ -126,10 +126,10 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/reverse-bits_2181102"
   },
   {
-    "topic-title": "Step 1: Learn the basics",
-    "subtopic-title": "Step 1.4: Know Basic Maths",
-    "question-name": "Check Palindrome",
-    "question-id": "chckplindrm",
+    "topic-title": "Beginner Problems",
+    "subtopic-title": "Basic Maths",
+    "question-name": "Palindrome Number",
+    "question-id": "practice-374",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/palindrome0746/1",
     "question-lc": "https://leetcode.com/problems/palindrome-number/",
     "question-cn": "https://www.codingninjas.com/studio/problems/palindrome-number_624662"
@@ -144,10 +144,10 @@
     "question-cn": "https://www.codingninjas.com/codestudio/problems/hcf-and-lcm_840448"
   },
   {
-    "topic-title": "Step 1: Learn the basics",
-    "subtopic-title": "Step 1.4: Know Basic Maths",
-    "question-name": "Armstrong Numbers",
-    "question-id": "rmstrngnmbrs",
+    "topic-title": "Beginner Problems",
+    "subtopic-title": "Basic Maths",
+    "question-name": "Check if the Number is Armstrong",
+    "question-id": "practice-366",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/armstrong-numbers2727/1",
     "question-lc": "https://leetcode.com/problems/armstrong-number/",
     "question-cn": "https://www.codingninjas.com/studio/problems/check-armstrong_589"
@@ -288,55 +288,55 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/selection-sort_624469"
   },
   {
-    "topic-title": "Step 2: Learn Important Sorting Techniques",
-    "subtopic-title": "Step 2.1: Sorting-I",
+    "topic-title": "Sorting",
+    "subtopic-title": "Algorithms",
     "question-name": "Bubble Sort",
-    "question-id": "bbblsrt",
+    "question-id": "practice-943",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/bubble-sort/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/bubble-sort_624380"
   },
   {
-    "topic-title": "Step 2: Learn Important Sorting Techniques",
-    "subtopic-title": "Step 2.1: Sorting-I",
-    "question-name": "Insertion Sort",
-    "question-id": "insrtinsrt",
+    "topic-title": "Sorting",
+    "subtopic-title": "Algorithms",
+    "question-name": "Insertion Sorting",
+    "question-id": "practice-944",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/insertion-sort/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/insertion-sort_624381"
   },
   {
-    "topic-title": "Step 2: Learn Important Sorting Techniques",
-    "subtopic-title": "Step 2.2: Sorting-II",
-    "question-name": "Merge Sort",
-    "question-id": "mrgsrt",
+    "topic-title": "Sorting",
+    "subtopic-title": "Algorithms",
+    "question-name": "Merge Sorting",
+    "question-id": "practice-945",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/merge-sort/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/merge-sort_5846"
   },
   {
-    "topic-title": "Step 2: Learn Important Sorting Techniques",
-    "subtopic-title": "Step 2.2: Sorting-II",
+    "topic-title": "Sorting",
+    "subtopic-title": "Algorithms",
     "question-name": "Recursive Bubble Sort",
-    "question-id": "rcrsivbbblsrt",
+    "question-id": "practice-881",
     "question-gfg": "https://www.geeksforgeeks.org/recursive-bubble-sort/",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/bubble-sort_624380"
   },
   {
-    "topic-title": "Step 2: Learn Important Sorting Techniques",
-    "subtopic-title": "Step 2.2: Sorting-II",
+    "topic-title": "Sorting",
+    "subtopic-title": "Algorithms",
     "question-name": "Recursive Insertion Sort",
-    "question-id": "rcrsivinsrtinsrt",
+    "question-id": "practice-882",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/insertion-sort/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/insertion-sort_624381"
   },
   {
-    "topic-title": "Step 2: Learn Important Sorting Techniques",
-    "subtopic-title": "Step 2.2: Sorting-II",
-    "question-name": "Quick Sort",
-    "question-id": "qicksrt",
+    "topic-title": "Sorting",
+    "subtopic-title": "Algorithms",
+    "question-name": "Quick Sorting",
+    "question-id": "practice-946",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/quick-sort/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/quick-sort_5844"
@@ -369,10 +369,10 @@
     "question-cn": "https://www.codingninjas.com/codestudio/problems/ninja-and-the-sorted-check_6581957"
   },
   {
-    "topic-title": "Step 3: Solve Problems on Arrays [Easy -> Medium -> Hard]",
-    "subtopic-title": "Step 3.1: Easy",
-    "question-name": "Remove duplicates from Sorted array",
-    "question-id": "rmvdplictsfrmsrtdrry",
+    "topic-title": "Arrays",
+    "subtopic-title": "Logic Building",
+    "question-name": "Remove duplicates from sorted array",
+    "question-id": "practice-47",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/remove-duplicate-elements-from-sorted-array/1",
     "question-lc": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
     "question-cn": "https://www.codingninjas.com/codestudio/problems/remove-duplicates-from-sorted-array_1102307"
@@ -405,10 +405,10 @@
     "question-cn": "https://www.codingninjas.com/codestudio/problems/ninja-and-the-zero-s_6581958"
   },
   {
-    "topic-title": "Step 3: Solve Problems on Arrays [Easy -> Medium -> Hard]",
-    "subtopic-title": "Step 3.1: Easy",
+    "topic-title": "Arrays",
+    "subtopic-title": "Fundamentals",
     "question-name": "Linear Search",
-    "question-id": "linrsrch",
+    "question-id": "practice-41",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/search-an-element-in-an-array-1587115621/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/codestudio/problems/linear-search_6922070"
@@ -3035,20 +3035,20 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/find-the-number-of-states_1377943"
   },
   {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.2: Problems on BFS/DFS",
+    "topic-title": "Graphs",
+    "subtopic-title": "Traversal Problems",
     "question-name": "Rotten Oranges",
-    "question-id": "rttnrngs",
+    "question-id": "practice-536",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/rotten-oranges2536/1",
     "question-lc": "https://leetcode.com/problems/rotting-oranges/",
     "question-cn": "https://www.codingninjas.com/studio/problems/rotting-oranges_701655"
   },
   {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.2: Problems on BFS/DFS",
-    "question-name": "Flood fill",
-    "question-id": "fldfill",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/flood-fill-algorithm1856/1",
+    "topic-title": "Graphs",
+    "subtopic-title": "Traversal Problems",
+    "question-name": "Flood fill algorithm",
+    "question-id": "practice-531",
+    "question-gfg": "https://www.geeksforgeeks.org/problems/flood-fill-algorithm1856/1",
     "question-lc": "https://leetcode.com/problems/flood-fill/",
     "question-cn": "https://www.codingninjas.com/studio/problems/flood-fill-_1082141"
   },
@@ -3071,46 +3071,46 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/detect-cycle-in-an-undirected-graph-_758967"
   },
   {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.2: Problems on BFS/DFS",
-    "question-name": "0/1 Matrix (Bfs Problem)",
-    "question-id": "01mtrixbfsprblm",
+    "topic-title": "Graphs",
+    "subtopic-title": "Traversal Problems",
+    "question-name": "Distance of nearest cell having one",
+    "question-id": "practice-530",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/distance-of-nearest-cell-having-1-1587115620/1",
     "question-lc": "https://leetcode.com/problems/01-matrix/",
     "question-cn": "https://www.codingninjas.com/studio/problems/distance-of-nearest-cell-having-1-in-a-binary-matrix_1169913"
   },
   {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.2: Problems on BFS/DFS",
-    "question-name": "Surrounded Regions (dfs)",
-    "question-id": "srrnddrginsdfs",
+    "topic-title": "Graphs",
+    "subtopic-title": "Traversal Problems",
+    "question-name": "Surrounded Regions",
+    "question-id": "practice-537",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/replace-os-with-xs0052/1",
     "question-lc": "https://leetcode.com/problems/surrounded-regions/",
     "question-cn": "https://www.codingninjas.com/studio/problems/replace-%E2%80%98o%E2%80%99-with-%E2%80%98x%E2%80%99_630517"
   },
   {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.2: Problems on BFS/DFS",
-    "question-name": "Number of Enclaves [flood fill impl\u2026",
-    "question-id": "nmbrfnclvsfldfillimplmnttinmltisrc",
+    "topic-title": "Graphs",
+    "subtopic-title": "Traversal Problems",
+    "question-name": "Number of enclaves",
+    "question-id": "practice-533",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/number-of-enclaves/1",
     "question-lc": "https://leetcode.com/problems/number-of-enclaves/",
     "question-cn": "https://www.codingninjas.com/studio/problems/matrix-traps_8365440"
   },
   {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.2: Problems on BFS/DFS",
-    "question-name": "Word ladder - 1",
-    "question-id": "wrdlddr1",
+    "topic-title": "Graphs",
+    "subtopic-title": "Hard Problems",
+    "question-name": "Word ladder I",
+    "question-id": "practice-509",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/word-ladder/1",
     "question-lc": "https://leetcode.com/problems/word-ladder/",
     "question-cn": "https://www.codingninjas.com/studio/problems/word-ladder_1102319"
   },
   {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.2: Problems on BFS/DFS",
-    "question-name": "Word ladder - 2",
-    "question-id": "wrdlddr2",
+    "topic-title": "Graphs",
+    "subtopic-title": "Hard Problems",
+    "question-name": "Word ladder II",
+    "question-id": "practice-510",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/word-ladder-ii/1",
     "question-lc": "https://leetcode.com/problems/word-ladder-ii/",
     "question-cn": "https://www.codingninjas.com/codestudio/problems/shortest-transition-paths_8391015"
@@ -3170,19 +3170,19 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/detect-cycle-in-a-directed-graph_1062626"
   },
   {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.3: Topo Sort and Problems",
-    "question-name": "Course Schedule - I",
-    "question-id": "crsschdli",
+    "topic-title": "Graphs",
+    "subtopic-title": "Hard Problems",
+    "question-name": "Course Schedule I",
+    "question-id": "practice-504",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/course-schedule/1",
     "question-lc": "https://leetcode.com/problems/course-schedule/",
     "question-cn": "https://www.codingninjas.com/studio/problems/course-schedule-ii_1069243"
   },
   {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.3: Topo Sort and Problems",
-    "question-name": "Course Schedule - II",
-    "question-id": "crsschdlii",
+    "topic-title": "Graphs",
+    "subtopic-title": "Hard Problems",
+    "question-name": "Course Schedule II",
+    "question-id": "practice-505",
     "question-gfg": "https://www.geeksforgeeks.org/problems/prerequisite-tasks/1",
     "question-lc": "https://leetcode.com/problems/course-schedule-ii/",
     "question-cn": "https://www.codingninjas.com/studio/problems/course-schedule-ii_1069243"
@@ -3242,28 +3242,28 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/dijkstra's-shortest-path_985358"
   },
   {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.4: Shortest Path Algorithms and Problems",
-    "question-name": "Shortest path in a binary maze",
-    "question-id": "shrtstpthinbinrymz",
+    "topic-title": "Graphs",
+    "subtopic-title": "Shortest Path Algorithms",
+    "question-name": "Shortest Distance in a Binary Maze",
+    "question-id": "practice-527",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/shortest-path-in-a-binary-maze-1655453161/1",
     "question-lc": "https://leetcode.com/problems/shortest-path-in-binary-matrix/",
     "question-cn": "https://www.codingninjas.com/studio/problems/shortest-path-in-a-binary-maze_893065"
   },
   {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.4: Shortest Path Algorithms and Problems",
+    "topic-title": "Graphs",
+    "subtopic-title": "Shortest Path Algorithms",
     "question-name": "Path with minimum effort",
-    "question-id": "pthwithminimmffrt",
+    "question-id": "practice-525",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/path-with-minimum-effort/1",
     "question-lc": "https://leetcode.com/problems/path-with-minimum-effort/",
     "question-cn": "https://www.codingninjas.com/studio/problems/path-with-minimum-effort_1380958"
   },
   {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.4: Shortest Path Algorithms and Problems",
-    "question-name": "Cheapest flights within k stops",
-    "question-id": "chpstflightswithinkstps",
+    "topic-title": "Graphs",
+    "subtopic-title": "Shortest Path Algorithms",
+    "question-name": "Cheapest flight within K stops",
+    "question-id": "practice-519",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/cheapest-flights-within-k-stops/1",
     "question-lc": "https://leetcode.com/problems/cheapest-flights-within-k-stops/",
     "question-cn": "https://www.codingninjas.com/studio/problems/saving-money_1171195"
@@ -3278,10 +3278,10 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/network-delay-time_1382215"
   },
   {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.4: Shortest Path Algorithms and Problems",
-    "question-name": "Number of ways to arrive at destina\u2026",
-    "question-id": "nmbrfwystrrivtdstintin",
+    "topic-title": "Graphs",
+    "subtopic-title": "Shortest Path Algorithms",
+    "question-name": "Number of ways to arrive at destination",
+    "question-id": "practice-524",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/number-of-ways-to-arrive-at-destination/1",
     "question-lc": "https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/",
     "question-cn": "https://www.codingninjas.com/studio/problems/number-of-ways_8360639"
@@ -3305,19 +3305,19 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/bellman-ford_2041977"
   },
   {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.4: Shortest Path Algorithms and Problems",
-    "question-name": "Floyd Warshal Algorithm",
-    "question-id": "flydwrshllgrithm",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/implementing-floyd-warshall2042/1",
+    "topic-title": "Graphs",
+    "subtopic-title": "Shortest Path Algorithms",
+    "question-name": "Floyd warshall algorithm",
+    "question-id": "practice-522",
+    "question-gfg": "https://www.geeksforgeeks.org/problems/implementing-floyd-warshall2042/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/floyd-warshall_2041979"
   },
   {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.4: Shortest Path Algorithms and Problems",
-    "question-name": "Find the city with the smallest num\u2026",
-    "question-id": "findthcitywiththsmllstnmbrfnighbrsinthrshlddistnc",
+    "topic-title": "Graphs",
+    "subtopic-title": "Shortest Path Algorithms",
+    "question-name": "Find the city with the smallest number of neighbors",
+    "question-id": "practice-521",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/1",
     "question-lc": "https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/",
     "question-cn": "https://www.codingninjas.com/studio/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance_1264289"
@@ -3341,10 +3341,10 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/minimum-spanning-tree_631769"
   },
   {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.5: MinimumSpanningTree/Disjoint Set and Problems",
-    "question-name": "Disjoint Set [Union by Rank]",
-    "question-id": "disjintstninbyrnk",
+    "topic-title": "Graphs",
+    "subtopic-title": "Minimum Spanning Tree",
+    "question-name": "Disjoint Set",
+    "question-id": "practice-516",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/disjoint-set-union-find/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/data-stream-as-disjoint-intervals_1382362"
@@ -3413,10 +3413,10 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/making-the-largest-island_1381282"
   },
   {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.5: MinimumSpanningTree/Disjoint Set and Problems",
-    "question-name": "Swim in rising water",
-    "question-id": "swiminrisingwtr",
+    "topic-title": "Graphs",
+    "subtopic-title": "Shortest Path Algorithms",
+    "question-name": "Swim in Rising Water",
+    "question-id": "practice-1006",
     "question-gfg": "https://leetcode.com/problems/swim-in-rising-water/",
     "question-lc": "https://leetcode.com/problems/swim-in-rising-water/",
     "question-cn": "https://www.codingninjas.com/studio/problems/minimum-time_8360128"
@@ -3845,10 +3845,10 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/divisible-set_3754960"
   },
   {
-    "topic-title": "Step 16: Dynamic Programming [Patterns and Problems]",
-    "subtopic-title": "Step 16.7: DP on LIS",
-    "question-name": "Longest String Chain|(DP-45)",
-    "question-id": "lngststringchindp45",
+    "topic-title": "Dynamic Programming",
+    "subtopic-title": "LIS",
+    "question-name": "Longest String Chain",
+    "question-id": "practice-640",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/longest-string-chain/1",
     "question-lc": "https://leetcode.com/problems/longest-string-chain/",
     "question-cn": "https://www.codingninjas.com/studio/problems/longest-string-chain_3752111"
