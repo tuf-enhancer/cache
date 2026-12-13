@@ -1017,46 +1017,46 @@
     "question-cn": ""
   },
   {
-    "topic-title": "Step 5: Strings [Basic and Medium]",
-    "subtopic-title": "Step 5.1: Basic and Easy String Problems",
+    "topic-title": "Beginner Problems",
+    "subtopic-title": "Basic Strings",
     "question-name": "Longest Common Prefix",
-    "question-id": "lngstcmmnprfix",
+    "question-id": "practice-395",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/longest-common-prefix-in-an-array5129/1",
     "question-lc": "https://leetcode.com/problems/longest-common-prefix/",
     "question-cn": "https://www.codingninjas.com/studio/problems/longest-common-prefix_628874"
   },
   {
-    "topic-title": "Step 5: Strings [Basic and Medium]",
-    "subtopic-title": "Step 5.1: Basic and Easy String Problems",
-    "question-name": "Isomorphic String",
-    "question-id": "ismrphicstring",
+    "topic-title": "Beginner Problems",
+    "subtopic-title": "Basic Strings",
+    "question-name": "Isomorphic Strings",
+    "question-id": "practice-393",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/isomorphic-strings-1587115620/1",
     "question-lc": "https://leetcode.com/problems/isomorphic-strings/",
     "question-cn": "https://www.codingninjas.com/studio/problems/isomorphic-strings-_1117636"
   },
   {
-    "topic-title": "Step 5: Strings [Basic and Medium]",
-    "subtopic-title": "Step 5.1: Basic and Easy String Problems",
-    "question-name": "check whether one string is a rotat\u2026",
-    "question-id": "chckwhthrnstringisrttinfnthr",
+    "topic-title": "Beginner Problems",
+    "subtopic-title": "Basic Strings",
+    "question-name": "Rotate String",
+    "question-id": "practice-398",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/check-if-strings-are-rotations-of-each-other-or-not-1587115620/1",
     "question-lc": "https://leetcode.com/problems/rotate-string/",
     "question-cn": "https://www.codingninjas.com/studio/problems/check-if-one-string-is-a-rotation-of-another-string_1115683"
   },
   {
-    "topic-title": "Step 5: Strings [Basic and Medium]",
-    "subtopic-title": "Step 5.1: Basic and Easy String Problems",
-    "question-name": "Check if two strings are anagram of\u2026",
-    "question-id": "chckiftwstringsrngrmfchthr",
+    "topic-title": "Beginner Problems",
+    "subtopic-title": "Basic Strings",
+    "question-name": "Valid Anagram",
+    "question-id": "practice-400",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/anagram-1587115620/1",
     "question-lc": "https://leetcode.com/problems/valid-anagram/",
     "question-cn": "https://www.codingninjas.com/studio/problems/anagram-pairs_626517"
   },
   {
-    "topic-title": "Step 5: Strings [Basic and Medium]",
-    "subtopic-title": "Step 5.2: Medium String Problems",
-    "question-name": "Sort Characters by frequency",
-    "question-id": "srtchrctrsbyfrqncy",
+    "topic-title": "Beginner Problems",
+    "subtopic-title": "Basic Strings",
+    "question-name": "Sort Characters by Frequency",
+    "question-id": "practice-399",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/sorting-elements-of-an-array-by-frequency/0",
     "question-lc": "https://leetcode.com/problems/sort-characters-by-frequency/",
     "question-cn": "https://www.codingninjas.com/studio/problems/sorting-characters-by-frequency_1263699"
@@ -2205,10 +2205,10 @@
     "question-cn": "https://www.codingninjas.com/codestudio/problems/convert-min-heap-to-max-heap_1381084"
   },
   {
-    "topic-title": "Step 11: Heaps [Learning, Medium, Hard Problems]",
-    "subtopic-title": "Step 11.2: Medium Problems",
-    "question-name": "Kth largest element in an array [us\u2026",
-    "question-id": "kthlrgstlmntinnrrysprirityq",
+    "topic-title": "Heaps",
+    "subtopic-title": "Theory and Implementation",
+    "question-name": "K-th Largest element in an array",
+    "question-id": "practice-578",
     "question-gfg": "https://www.geeksforgeeks.org/problems/k-largest-elements4206/1",
     "question-lc": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
     "question-cn": "https://www.codingninjas.com/codestudio/problems/k-largest-elements_796005"
@@ -2277,19 +2277,19 @@
     "question-cn": "https://www.codingninjas.com/codestudio/problems/design-twitter_8380711"
   },
   {
-    "topic-title": "Step 11: Heaps [Learning, Medium, Hard Problems]",
-    "subtopic-title": "Step 11.3: Hard Problems",
-    "question-name": "Connect `n` ropes with minimal cost",
-    "question-id": "cnnctnrpswithminimlcst",
+    "topic-title": "Heaps",
+    "subtopic-title": "FAQs",
+    "question-name": "Minimum Cost to Connect Sticks",
+    "question-id": "practice-755",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/minimum-cost-of-ropes-1587115620/1",
-    "question-lc": "",
+    "question-lc": "https://leetcode.com/problems/minimum-cost-to-connect-sticks/",
     "question-cn": "https://www.codingninjas.com/studio/problems/connect-n-ropes-with-minimum-cost_625783"
   },
   {
-    "topic-title": "Step 11: Heaps [Learning, Medium, Hard Problems]",
-    "subtopic-title": "Step 11.3: Hard Problems",
-    "question-name": "Kth largest element in a stream of \u2026",
-    "question-id": "kthlrgstlmntinstrmfrnningintgrs",
+    "topic-title": "Heaps",
+    "subtopic-title": "FAQs",
+    "question-name": "Kth largest element in a stream of running integers",
+    "question-id": "practice-567",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/kth-largest-element-in-a-stream2220/1",
     "question-lc": "https://leetcode.com/problems/kth-largest-element-in-a-stream/",
     "question-cn": "https://www.codingninjas.com/studio/problems/kth-largest-element-in-a-stream_800301"
