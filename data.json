@@ -1269,19 +1269,19 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/check-if-linked-list-is-palindrome_985248"
   },
   {
-    "topic-title": "Step 6: Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
-    "subtopic-title": "Step 6.3: Medium Problems of LL",
-    "question-name": "Segrregate odd and even nodes in LL",
-    "question-id": "sgrrgtddndvnndsinll",
+    "topic-title": "Linked-List",
+    "subtopic-title": "Logic Building",
+    "question-name": "Segregate odd and even nodes in Linked List",
+    "question-id": "practice-628",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/segregate-even-and-odd-nodes-in-a-linked-list5035/1",
     "question-lc": "https://leetcode.com/problems/odd-even-linked-list/",
     "question-cn": "https://www.codingninjas.com/studio/problems/segregate-even-and-odd-nodes-in-a-linked-list_1116100"
   },
   {
-    "topic-title": "Step 6: Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
-    "subtopic-title": "Step 6.3: Medium Problems of LL",
-    "question-name": "Remove Nth node from the back of th\u2026",
-    "question-id": "rmvnthndfrmthbckfthll",
+    "topic-title": "Linked-List",
+    "subtopic-title": "Logic Building",
+    "question-name": "Remove Nth node from the back of the LL",
+    "question-id": "practice-626",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/nth-node-from-end-of-linked-list/1",
     "question-lc": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
     "question-cn": "https://www.codingninjas.com/studio/problems/delete-kth-node-from-end_799912"
@@ -1305,10 +1305,10 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/sort-linked-list_625193"
   },
   {
-    "topic-title": "Step 6: Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
-    "subtopic-title": "Step 6.3: Medium Problems of LL",
-    "question-name": "Sort a LL of 0's 1's and 2's by cha\u2026",
-    "question-id": "srtllf0s1snd2sbychnginglinks",
+    "topic-title": "Linked-List",
+    "subtopic-title": "Logic Building",
+    "question-name": "Sort a Linked List of 0's 1's and 2's",
+    "question-id": "practice-629",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/given-a-linked-list-of-0s-1s-and-2s-sort-it/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/sort-linked-list-of-0s-1s-2s_1071937"
@@ -1341,19 +1341,19 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/add-two-numbers_1170520"
   },
   {
-    "topic-title": "Step 6: Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
-    "subtopic-title": "Step 6.4: Medium Problems of DLL",
-    "question-name": "Delete all occurrences of a key in \u2026",
-    "question-id": "dltllccrrncsfkyindll",
+    "topic-title": "Linked-List",
+    "subtopic-title": "FAQS (DLL)",
+    "question-name": "Delete all occurrences of a key in DLL",
+    "question-id": "practice-609",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/delete-all-occurrences-of-a-given-key-in-a-doubly-linked-list/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/delete-all-occurrences-of-a-given-key-in-a-doubly-linked-list_8160461"
   },
   {
-    "topic-title": "Step 6: Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
-    "subtopic-title": "Step 6.4: Medium Problems of DLL",
-    "question-name": "Find pairs with given sum in DLL",
-    "question-id": "findpirswithgivnsmindll",
+    "topic-title": "Linked-List",
+    "subtopic-title": "FAQS (DLL)",
+    "question-name": "Find Pairs with Given Sum in Doubly Linked List",
+    "question-id": "practice-452",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/find-pairs-with-given-sum-in-doubly-linked-list/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/find-pairs-with-given-sum-in-doubly-linked-list_1164172"
@@ -1386,12 +1386,21 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/rotate-linked-list_920454"
   },
   {
-    "topic-title": "Step 6: Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
-    "subtopic-title": "Step 6.5: Hard Problems of LL",
+    "topic-title": "Linked-List",
+    "subtopic-title": "FAQs (Hard)",
+    "question-name": "Merge two Sorted Lists",
+    "question-id": "practice-613",
+    "question-gfg": "https://www.geeksforgeeks.org/problems/merge-two-sorted-linked-lists/1",
+    "question-lc": "https://leetcode.com/problems/merge-two-sorted-lists/",
+    "question-cn": ""
+  },
+  {
+    "topic-title": "Linked-List",
+    "subtopic-title": "FAQs (Hard)",
     "question-name": "Flattening of LL",
-    "question-id": "flttningfll",
+    "question-id": "practice-612",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/flattening-a-linked-list/1",
-    "question-lc": "",
+    "question-lc": "https://leetcode.com/problems/flatten-a-multilevel-doubly-linked-list/",
     "question-cn": "https://www.codingninjas.com/studio/problems/flatten-a-linked-list_1112655"
   },
   {
