@@ -576,19 +576,19 @@
     "question-cn": "https://www.codingninjas.com/codestudio/problems/rotate-the-matrix_6825090"
   },
   {
-    "topic-title": "Step 3: Solve Problems on Arrays [Easy -> Medium -> Hard]",
-    "subtopic-title": "Step 3.2: Medium",
+    "topic-title": "Arrays",
+    "subtopic-title": "FAQs (Medium)",
     "question-name": "Print the matrix in spiral manner",
-    "question-id": "printthmtrixinspirlmnnr",
+    "question-id": "practice-33",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/spirally-traversing-a-matrix-1587115621/1",
     "question-lc": "https://leetcode.com/problems/spiral-matrix/",
     "question-cn": "https://www.codingninjas.com/codestudio/problems/spiral-matrix_6922069"
   },
   {
-    "topic-title": "Step 3: Solve Problems on Arrays [Easy -> Medium -> Hard]",
-    "subtopic-title": "Step 3.2: Medium",
+    "topic-title": "Hashing",
+    "subtopic-title": "FAQs",
     "question-name": "Count subarrays with given sum",
-    "question-id": "sbrrywithgivnsm",
+    "question-id": "practice-561",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/subarrays-with-sum-k/1",
     "question-lc": "https://leetcode.com/problems/subarray-sum-equals-k/",
     "question-cn": "https://www.codingninjas.com/studio/problems/subarray-sums-i_1467103"
@@ -1125,10 +1125,10 @@
     "question-cn": "https://www.codingninjas.com/codestudio/problems/reverse-words_7037425"
   },
   {
-    "topic-title": "Step 6: Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
-    "subtopic-title": "Step 6.1: Learn 1D LinkedList",
-    "question-name": "Introduction to LinkedList, learn a\u2026",
-    "question-id": "intrdctintlinkdlistlrnbtstrctndhwisndrprsntd",
+    "topic-title": "Linked-List",
+    "subtopic-title": "Fundamentals (Single LL)",
+    "question-name": "Introduction to Singly LinkedList",
+    "question-id": "practice-1237",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/introduction-to-linked-list/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/introduction-to-linked-list_8144737"
@@ -1296,10 +1296,10 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/delete-middle-node_763267"
   },
   {
-    "topic-title": "Step 6: Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
-    "subtopic-title": "Step 6.3: Medium Problems of LL",
+    "topic-title": "Linked-List",
+    "subtopic-title": "FAQs (Hard)",
     "question-name": "Sort LL",
-    "question-id": "srtll",
+    "question-id": "practice-616",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/sort-a-linked-list/1",
     "question-lc": "https://leetcode.com/problems/sort-list/",
     "question-cn": "https://www.codingninjas.com/studio/problems/sort-linked-list_625193"
@@ -1314,10 +1314,10 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/sort-linked-list-of-0s-1s-2s_1071937"
   },
   {
-    "topic-title": "Step 6: Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
-    "subtopic-title": "Step 6.3: Medium Problems of LL",
+    "topic-title": "Linked-List",
+    "subtopic-title": "FAQs (Medium)",
     "question-name": "Find the intersection point of Y LL",
-    "question-id": "findthintrsctinpintfyll",
+    "question-id": "practice-621",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/intersection-point-in-y-shapped-linked-lists/1",
     "question-lc": "https://leetcode.com/problems/intersection-of-two-linked-lists/",
     "question-cn": "https://www.codingninjas.com/studio/problems/-intersection-of-two-linked-lists_630457"
@@ -1359,30 +1359,30 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/find-pairs-with-given-sum-in-doubly-linked-list_1164172"
   },
   {
-    "topic-title": "Step 6: Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
-    "subtopic-title": "Step 6.4: Medium Problems of DLL",
+    "topic-title": "Linked-List",
+    "subtopic-title": "FAQS (DLL)",
     "question-name": "Remove duplicates from sorted DLL",
-    "question-id": "rmvdplictsfrmsrtddll",
+    "question-id": "practice-610",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/remove-duplicates-from-a-sorted-doubly-linked-list/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/remove-duplicates-from-a-sorted-doubly-linked-list_2420283"
   },
   {
-    "topic-title": "Step 6: Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
-    "subtopic-title": "Step 6.5: Hard Problems of LL",
+    "topic-title": "Linked-List",
+    "subtopic-title": "FAQs (Hard)",
     "question-name": "Reverse LL in group of given size K",
-    "question-id": "rvrsllingrpfgivnsizk",
+    "question-id": "practice-614",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/reverse-a-linked-list-in-groups-of-given-size/1",
     "question-lc": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
     "question-cn": "https://www.codingninjas.com/studio/problems/reverse-list-in-k-groups_983644"
   },
   {
-    "topic-title": "Step 6: Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
-    "subtopic-title": "Step 6.5: Hard Problems of LL",
+    "topic-title": "Linked-List",
+    "subtopic-title": "FAQs (Hard)",
     "question-name": "Rotate a LL",
-    "question-id": "rttll",
+    "question-id": "practice-615",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/rotate-a-linked-list/1",
-    "question-lc": "https://leetcode.com/problems/rotate-list/description/",
+    "question-lc": "https://leetcode.com/problems/rotate-list/",
     "question-cn": "https://www.codingninjas.com/studio/problems/rotate-linked-list_920454"
   },
   {
@@ -1395,10 +1395,10 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/flatten-a-linked-list_1112655"
   },
   {
-    "topic-title": "Step 6: Learn LinkedList [Single LL, Double LL, Medium, Hard Problems]",
-    "subtopic-title": "Step 6.5: Hard Problems of LL",
-    "question-name": "Clone a Linked List with random and\u2026",
-    "question-id": "clnlinkdlistwithrndmndnxtpintr",
+    "topic-title": "Linked-List",
+    "subtopic-title": "FAQs (Hard)",
+    "question-name": "Clone a LL with random and next pointer",
+    "question-id": "practice-611",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/clone-a-linked-list-with-next-and-random-pointer/1",
     "question-lc": "https://leetcode.com/problems/copy-list-with-random-pointer/",
     "question-cn": "https://www.codingninjas.com/studio/problems/clone-a-linked-list-with-random-pointers_983604"
