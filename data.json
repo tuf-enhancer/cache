@@ -756,19 +756,19 @@
     "question-cn": "https://www.codingninjas.com/codestudio/problems/first-and-last-position-of-an-element-in-sorted-array_1082549"
   },
   {
-    "topic-title": "Step 4: Binary Search [1D, 2D Arrays, Search Space]",
-    "subtopic-title": "Step 4.1: BS on 1D Arrays",
-    "question-name": "Count occurrences of a number in a \u2026",
-    "question-id": "cntccrrncsfnmbrinsrtdrrywithdplicts",
+    "topic-title": "Binary Search",
+    "subtopic-title": "Logic Building",
+    "question-name": "Count Occurrences in a Sorted Array",
+    "question-id": "practice-229",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/number-of-occurrence2259/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/codestudio/problems/occurrence-of-x-in-a-sorted-array_630456"
   },
   {
-    "topic-title": "Step 4: Binary Search [1D, 2D Arrays, Search Space]",
-    "subtopic-title": "Step 4.1: BS on 1D Arrays",
-    "question-name": "Search in Rotated Sorted Array I",
-    "question-id": "srchinrttdsrtdrryi",
+    "topic-title": "Binary Search",
+    "subtopic-title": "Logic Building",
+    "question-name": "Search in rotated sorted array-I",
+    "question-id": "practice-87",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/search-in-a-rotated-array4618/1",
     "question-lc": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
     "question-cn": "https://www.codingninjas.com/codestudio/problems/search-in-rotated-sorted-array_1082554"
@@ -810,10 +810,10 @@
     "question-cn": "https://www.codingninjas.com/codestudio/problems/unique-element-in-sorted-array_1112654"
   },
   {
-    "topic-title": "Step 4: Binary Search [1D, 2D Arrays, Search Space]",
-    "subtopic-title": "Step 4.1: BS on 1D Arrays",
+    "topic-title": "Binary Search",
+    "subtopic-title": "FAQs",
     "question-name": "Find peak element",
-    "question-id": "findpklmnt",
+    "question-id": "practice-75",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/peak-element/1",
     "question-lc": "https://leetcode.com/problems/find-peak-element/",
     "question-cn": "https://www.codingninjas.com/codestudio/problems/find-peak-element_1081482"
@@ -945,10 +945,10 @@
     "question-cn": "https://www.codingninjas.com/codestudio/problems/k-th-element-of-2-sorted-array_1164159"
   },
   {
-    "topic-title": "Step 4: Binary Search [1D, 2D Arrays, Search Space]",
-    "subtopic-title": "Step 4.3: BS on 2D Arrays",
-    "question-name": "Find the row with maximum number of\u2026",
-    "question-id": "findthrwwithmximmnmbrf1s",
+    "topic-title": "Binary Search",
+    "subtopic-title": "2D Arrays",
+    "question-name": "Find row with maximum 1's",
+    "question-id": "practice-66",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/row-with-max-1s0023/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/codestudio/problems/row-of-a-matrix-with-maximum-ones_982768"
@@ -990,10 +990,10 @@
     "question-cn": "https://www.codingninjas.com/codestudio/problems/median-of-a-row-wise-sorted-matrix_1115473"
   },
   {
-    "topic-title": "Step 5: Strings [Basic and Medium]",
-    "subtopic-title": "Step 5.1: Basic and Easy String Problems",
-    "question-name": "Remove outermost Paranthesis",
-    "question-id": "rmvtrmstprnthsis",
+    "topic-title": "Strings (Basic and Medium)",
+    "subtopic-title": "Parentheses",
+    "question-name": "Remove Outermost Parentheses",
+    "question-id": "practice-892",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/outermost-parentheses/1",
     "question-lc": "https://leetcode.com/problems/remove-outermost-parentheses/",
     "question-cn": "https://www.codingninjas.com/codestudio/problems/maximum-nesting-depth-of-the-parentheses_8144741"
@@ -1062,46 +1062,46 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/sorting-characters-by-frequency_1263699"
   },
   {
-    "topic-title": "Step 5: Strings [Basic and Medium]",
-    "subtopic-title": "Step 5.2: Medium String Problems",
-    "question-name": "Maximum Nesting Depth of Paranthesi\u2026",
-    "question-id": "mximmnstingdpthfprnthsis",
+    "topic-title": "Strings (Basic and Medium)",
+    "subtopic-title": "Parentheses",
+    "question-name": "Maximum Nesting Depth of the Parentheses",
+    "question-id": "practice-674",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/maximum-nesting-depth-of-the-parentheses/1",
     "question-lc": "https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/",
     "question-cn": ""
   },
   {
-    "topic-title": "Step 5: Strings [Basic and Medium]",
-    "subtopic-title": "Step 5.2: Medium String Problems",
-    "question-name": "Roman Number to Integer and vice ve\u2026",
-    "question-id": "rmnnmbrtintgrndvicvrs",
+    "topic-title": "Strings (Basic and Medium)",
+    "subtopic-title": "String Conversions",
+    "question-name": "Roman to Integer",
+    "question-id": "practice-903",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/roman-number-to-integer3201/1",
     "question-lc": "https://leetcode.com/problems/roman-to-integer/",
     "question-cn": "https://www.codingninjas.com/studio/problems/roman-numeral-to-integer_981308"
   },
   {
-    "topic-title": "Step 5: Strings [Basic and Medium]",
-    "subtopic-title": "Step 5.2: Medium String Problems",
-    "question-name": "Implement Atoi",
-    "question-id": "implmntti",
+    "topic-title": "Strings (Basic and Medium)",
+    "subtopic-title": "String Conversions",
+    "question-name": "String to Integer (atoi)",
+    "question-id": "practice-974",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/implement-atoi/1",
     "question-lc": "https://leetcode.com/problems/string-to-integer-atoi/",
     "question-cn": "https://www.codingninjas.com/studio/problems/implement-atoi-function_981270"
   },
   {
-    "topic-title": "Step 5: Strings [Basic and Medium]",
-    "subtopic-title": "Step 5.2: Medium String Problems",
+    "topic-title": "Strings (Basic and Medium)",
+    "subtopic-title": "Substring Problems",
     "question-name": "Count Number of Substrings",
-    "question-id": "cntnmbrfsbstrings",
+    "question-id": "practice-19364",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/count-number-of-substrings4528/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/count-with-k-different-characters_1214627"
   },
   {
-    "topic-title": "Step 5: Strings [Basic and Medium]",
-    "subtopic-title": "Step 5.2: Medium String Problems",
-    "question-name": "Longest Palindromic Substring[Do it\u2026",
-    "question-id": "lngstplindrmicsbstringditwithtdp",
+    "topic-title": "Strings (Basic and Medium)",
+    "subtopic-title": "Substring Problems",
+    "question-name": "Longest Palindromic Substring",
+    "question-id": "practice-638",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/longest-palindrome-in-a-string1956/1",
     "question-lc": "https://leetcode.com/problems/longest-palindromic-substring/",
     "question-cn": ""
