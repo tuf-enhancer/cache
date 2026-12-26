@@ -2889,21 +2889,21 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/dfs-traversal_630462"
   },
   {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.2: Problems on BFS/DFS",
-    "question-name": "Number of provinces (leetcode)",
-    "question-id": "nmbrfprvincsltcd",
+    "topic-title": "Graphs",
+    "subtopic-title": "Traversal Problems",
+    "question-name": "Number of provinces",
+    "question-id": "practice-535",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/number-of-provinces/1",
     "question-lc": "https://leetcode.com/problems/number-of-provinces/",
     "question-cn": "https://www.codingninjas.com/studio/problems/find-the-number-of-states_1377943"
   },
   {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.2: Problems on BFS/DFS",
-    "question-name": "Connected Components Problem in Mat\u2026",
-    "question-id": "cnnctdcmpnntsprblminmtrix",
+    "topic-title": "Graphs",
+    "subtopic-title": "Traversal Problems",
+    "question-name": "Number of islands",
+    "question-id": "practice-534",
     "question-gfg": "https://www.geeksforgeeks.org/problems/find-the-number-of-islands/1",
-    "question-lc": "",
+    "question-lc": "https://leetcode.com/problems/number-of-islands/",
     "question-cn": "https://www.codingninjas.com/studio/problems/find-the-number-of-states_1377943"
   },
   {
@@ -2925,22 +2925,13 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/flood-fill-_1082141"
   },
   {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.2: Problems on BFS/DFS",
-    "question-name": "Cycle Detection in unirected Graph \u2026",
-    "question-id": "cycldtctininnirctdgrphbfs",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/detect-cycle-in-an-undirected-graph/1",
-    "question-lc": "",
-    "question-cn": "https://www.codingninjas.com/studio/problems/detect-cycle-in-an-undirected-graph-_758967"
-  },
-  {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.2: Problems on BFS/DFS",
-    "question-name": "Cycle Detection in undirected Graph\u2026",
-    "question-id": "cycldtctininndirctdgrphdfs",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/detect-cycle-in-an-undirected-graph/1",
-    "question-lc": "",
-    "question-cn": "https://www.codingninjas.com/studio/problems/detect-cycle-in-an-undirected-graph-_758967"
+    "topic-title": "Graphs",
+    "subtopic-title": "Cycles",
+    "question-name": "Detect a cycle in an undirected graph",
+    "question-id": "practice-501",
+    "question-gfg": "https://www.geeksforgeeks.org/problems/detect-cycle-in-an-undirected-graph/1",
+    "question-lc": "https://leetcode.com/problems/course-schedule/",
+    "question-cn": "https://www.naukri.com/code360/problems/cycle-detection-in-undirected-graph_1062670"
   },
   {
     "topic-title": "Graphs",
@@ -3105,13 +3096,13 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/dijkstra's-shortest-path_985358"
   },
   {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.4: Shortest Path Algorithms and Problems",
-    "question-name": "Why priority Queue is used in Djisk\u2026",
-    "question-id": "whyprirityqissdindjisktrslgrithm",
-    "question-gfg": "https://www.geeksforgeeks.org/can-we-use-simple-queue-instead-of-priority-queue-to-implement-dijkstras-algorithm/",
-    "question-lc": "",
-    "question-cn": "https://www.codingninjas.com/studio/problems/dijkstra's-shortest-path_985358"
+    "topic-title": "Graphs",
+    "subtopic-title": "Shortest Path Algorithms",
+    "question-name": "Print Shortest Path",
+    "question-id": "practice-526",
+    "question-gfg": "https://www.geeksforgeeks.org/problems/shortest-path-in-weighted-undirected-graph/1",
+    "question-lc": "https://leetcode.com/problems/shortest-path-visiting-all-nodes/description/",
+    "question-cn": "https://www.naukri.com/code360/problems/dijkstra-s-shortest-path_920469"
   },
   {
     "topic-title": "Graphs",
@@ -3159,13 +3150,13 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/number-of-ways_8360639"
   },
   {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.4: Shortest Path Algorithms and Problems",
-    "question-name": "Minimum steps to reach end from sta\u2026",
-    "question-id": "minimmstpstrchndfrmstrtbyprfrmingmltiplictinndmdprtinswithrrylmnts",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/minimum-number-of-jumps-1587115620/1",
+    "topic-title": "Graphs",
+    "subtopic-title": "Shortest Path Algorithms",
+    "question-name": "Minimum multiplications to reach end",
+    "question-id": "practice-523",
+    "question-gfg": "https://www.geeksforgeeks.org/problems/minimum-multiplications-to-reach-end/1",
     "question-lc": "",
-    "question-cn": "https://www.codingninjas.com/studio/problems/minimum-operations_8360665"
+    "question-cn": "https://www.naukri.com/code360/problems/minimum-operations_8360665"
   },
   {
     "topic-title": "Graphs",
@@ -3195,19 +3186,10 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance_1264289"
   },
   {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.5: MinimumSpanningTree/Disjoint Set and Problems",
-    "question-name": "Minimum Spanning Tree",
-    "question-id": "minimmspnningtr",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/minimum-spanning-tree/1",
-    "question-lc": "",
-    "question-cn": "https://www.codingninjas.com/studio/problems/minimum-spanning-tree_631769"
-  },
-  {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.5: MinimumSpanningTree/Disjoint Set and Problems",
-    "question-name": "Prim's Algorithm",
-    "question-id": "primslgrithm",
+    "topic-title": "Graphs",
+    "subtopic-title": "Minimum Spanning Tree",
+    "question-name": "MST theory",
+    "question-id": "practice-1221",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/minimum-spanning-tree/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/minimum-spanning-tree_631769"
