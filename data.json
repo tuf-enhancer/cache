@@ -2727,28 +2727,19 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/minimum-element-in-bst_8160462"
   },
   {
-    "topic-title": "Step 14: Binary Search Trees [Concept and Problems]",
-    "subtopic-title": "Step 14.2: Practice Problems",
-    "question-name": "Ceil in a Binary Search Tree",
-    "question-id": "cilinbinrysrchtr",
+    "topic-title": "Binary Search Trees",
+    "subtopic-title": "Theory and Basics",
+    "question-name": "Floor and Ceil in a BST",
+    "question-id": "practice-107",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/implementing-ceil-in-bst/1",
-    "question-lc": "",
-    "question-cn": "https://www.codingninjas.com/studio/problems/ceil-from-bst_920464"
-  },
-  {
-    "topic-title": "Step 14: Binary Search Trees [Concept and Problems]",
-    "subtopic-title": "Step 14.2: Practice Problems",
-    "question-name": "Floor in a Binary Search Tree",
-    "question-id": "flrinbinrysrchtr",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/floor-in-bst/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/codestudio/problems/floor-from-bst_625868"
   },
   {
-    "topic-title": "Step 14: Binary Search Trees [Concept and Problems]",
-    "subtopic-title": "Step 14.2: Practice Problems",
-    "question-name": "Insert a given Node in Binary Searc\u2026",
-    "question-id": "insrtgivnndinbinrysrchtr",
+    "topic-title": "Binary Search Trees",
+    "subtopic-title": "Medium",
+    "question-name": "Insert a given node in BST",
+    "question-id": "practice-104",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/insert-a-node-in-a-bst/1",
     "question-lc": "https://leetcode.com/problems/insert-into-a-binary-search-tree/",
     "question-cn": "https://www.codingninjas.com/studio/problems/insert-into-a-binary-search-tree_1279913"
@@ -2808,13 +2799,13 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/predecessor-and-successor-in-bst_893049"
   },
   {
-    "topic-title": "Step 14: Binary Search Trees [Concept and Problems]",
-    "subtopic-title": "Step 14.2: Practice Problems",
-    "question-name": "Merge 2 BST's",
-    "question-id": "mrg2bsts",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/merge-two-bst-s/1",
+    "topic-title": "Binary Search Trees",
+    "subtopic-title": "FAQs",
+    "question-name": "BST iterator",
+    "question-id": "practice-96",
+    "question-gfg": "https://www.geeksforgeeks.org/implement-binary-search-treebst-iterator/",
     "question-lc": "https://leetcode.com/problems/binary-search-tree-iterator/",
-    "question-cn": "https://www.codingninjas.com/studio/problems/merge-two-bsts_920474"
+    "question-cn": "https://www.naukri.com/code360/problems/bst-iterator_1112601"
   },
   {
     "topic-title": "Binary Search Trees",
