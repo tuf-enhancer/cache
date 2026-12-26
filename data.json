@@ -1431,19 +1431,10 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/good-numbers_625508"
   },
   {
-    "topic-title": "Step 7: Recursion [PatternWise]",
-    "subtopic-title": "Step 7.1: Get a Strong Hold",
-    "question-name": "Sort a stack using recursion",
-    "question-id": "srtstcksingrcrsin",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/sort-a-stack/1",
-    "question-lc": "",
-    "question-cn": "https://www.codingninjas.com/codestudio/problems/sort-stack_1229505"
-  },
-  {
-    "topic-title": "Step 7: Recursion [PatternWise]",
-    "subtopic-title": "Step 7.1: Get a Strong Hold",
-    "question-name": "Reverse a stack using recursion",
-    "question-id": "rvrsstcksingrcrsin",
+    "topic-title": "Recursion",
+    "subtopic-title": "Implementation Problems",
+    "question-name": "Reverse a Stack",
+    "question-id": "practice-901",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/reverse-a-stack/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/reverse-stack-using-recursion_631875"
