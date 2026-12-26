@@ -360,10 +360,19 @@
     "question-cn": "https://www.codingninjas.com/codestudio/problems/ninja-and-the-second-order-elements_6581960"
   },
   {
-    "topic-title": "Step 3: Solve Problems on Arrays [Easy -> Medium -> Hard]",
-    "subtopic-title": "Step 3.1: Easy",
-    "question-name": "Check if the array is sorted",
-    "question-id": "chckifthrryissrtd",
+    "topic-title": "Beginner Problems",
+    "subtopic-title": "Basic Arrays",
+    "question-name": "Check if the Array is Sorted I",
+    "question-id": "practice-340",
+    "question-gfg": "https://practice.geeksforgeeks.org/problems/check-if-an-array-is-sorted0701/1",
+    "question-lc": "https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/",
+    "question-cn": "https://www.codingninjas.com/codestudio/problems/ninja-and-the-sorted-check_6581957"
+  },
+  {
+    "topic-title": "Beginner Problems",
+    "subtopic-title": "Basic Recursion",
+    "question-name": "Check if the Array is Sorted II",
+    "question-id": "practice-379",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/check-if-an-array-is-sorted0701/1",
     "question-lc": "https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/",
     "question-cn": "https://www.codingninjas.com/codestudio/problems/ninja-and-the-sorted-check_6581957"
@@ -549,13 +558,22 @@
     "question-cn": "https://www.codingninjas.com/codestudio/problems/superior-elements_6783446"
   },
   {
-    "topic-title": "Step 3: Solve Problems on Arrays [Easy -> Medium -> Hard]",
-    "subtopic-title": "Step 3.2: Medium",
-    "question-name": "Longest Consecutive Sequence in an \u2026",
-    "question-id": "lngstcnsctivsqncinnrry",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/longest-consecutive-subsequence2449/0",
-    "question-lc": "https://leetcode.com/problems/longest-consecutive-sequence/solution/",
-    "question-cn": "https://www.codingninjas.com/codestudio/problems/longest-successive-elements_6811740"
+    "topic-title": "Arrays",
+    "subtopic-title": "FAQs (Medium)",
+    "question-name": "Pascal's Triangle II",
+    "question-id": "practice-812",
+    "question-gfg": "https://www.geeksforgeeks.org/problems/pascal-triangle0652/1",
+    "question-lc": "https://leetcode.com/problems/pascals-triangle-ii/",
+    "question-cn": ""
+  },
+  {
+    "topic-title": "Arrays",
+    "subtopic-title": "FAQs (Medium)",
+    "question-name": "Pascal's Triangle III",
+    "question-id": "practice-32",
+    "question-gfg": "https://www.hackerrank.com/challenges/pascals-triangle/problem",
+    "question-lc": "",
+    "question-cn": ""
   },
   {
     "topic-title": "Arrays",
