@@ -2017,6 +2017,15 @@
   },
   {
     "topic-title": "Sliding Window / 2 Pointer",
+    "subtopic-title": "Pattern and Template",
+    "question-name": "Theory",
+    "question-id": "practice-1254",
+    "question-gfg": "https://www.geeksforgeeks.org/explore?category=two-pointer-algorithm,sliding-window",
+    "question-lc": "https://leetcode.com/problem-list/sliding-window/",
+    "question-cn": "https://www.naukri.com/code360/library/sliding-window"
+  },
+  {
+    "topic-title": "Sliding Window / 2 Pointer",
     "subtopic-title": "Longest and Smallest Window Problems",
     "question-name": "Longest Substring Without Repeating Characters",
     "question-id": "practice-929",
