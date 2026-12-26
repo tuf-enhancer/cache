@@ -1746,10 +1746,19 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/l-to-r-xor_8160412"
   },
   {
-    "topic-title": "Step 9: Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
-    "subtopic-title": "Step 9.1: Learning",
+    "topic-title": "Stack / Queues",
+    "subtopic-title": "Implementation",
+    "question-name": "Implementation using different DS",
+    "question-id": "practice-1256",
+    "question-gfg": "",
+    "question-lc": "",
+    "question-cn": ""
+  },
+  {
+    "topic-title": "Stack / Queues",
+    "subtopic-title": "Implementation",
     "question-name": "Implement Stack using Arrays",
-    "question-id": "implmntstcksingrrys",
+    "question-id": "practice-390",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/implement-stack-using-array/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/stack-implementation-using-array_3210209"
