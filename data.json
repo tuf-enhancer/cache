@@ -1261,6 +1261,15 @@
   },
   {
     "topic-title": "Linked-List",
+    "subtopic-title": "Fundamentals (Single LL)",
+    "question-name": "Insertion before the value X in Linked List",
+    "question-id": "practice-359",
+    "question-gfg": "https://www.geeksforgeeks.org/dsa/insert-a-node-in-linked-list-before-a-given-node/",
+    "question-lc": "",
+    "question-cn": "https://www.naukri.com/code360/problems/insert-node-before-value_9886941"
+  },
+  {
+    "topic-title": "Linked-List",
     "subtopic-title": "Logic Building",
     "question-name": "Reverse a LL",
     "question-id": "practice-627",
@@ -1294,6 +1303,114 @@
     "question-gfg": "https://practice.geeksforgeeks.org/problems/find-length-of-loop/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/find-length-of-loop_8160455"
+  },
+  {
+    "topic-title": "Linked-List",
+    "subtopic-title": "Fundamentals (Doubly LL)",
+    "question-name": "Introduction to Doubly LL",
+    "question-id": "practice-1234",
+    "question-gfg": "",
+    "question-lc": "https://leetcode.com/problem-list/doubly-linked-list/",
+    "question-cn": "https://www.naukri.com/code360/problems/introduction-to-doubly-linked-list_8160413"
+  },
+  {
+    "topic-title": "Linked-List",
+    "subtopic-title": "Fundamentals (Doubly LL)",
+    "question-name": "Deletion in Doubly LL",
+    "question-id": "practice-1232",
+    "question-gfg": "https://www.geeksforgeeks.org/problems/delete-node-in-doubly-linked-list/1",
+    "question-lc": "",
+    "question-cn": ""
+  },
+  {
+    "topic-title": "Linked-List",
+    "subtopic-title": "Fundamentals (Doubly LL)",
+    "question-name": "Insertion in DLL",
+    "question-id": "practice-1233",
+    "question-gfg": "https://www.geeksforgeeks.org/problems/insert-a-node-in-doubly-linked-list/1",
+    "question-lc": "",
+    "question-cn": "https://www.naukri.com/code360/problems/insertion-in-doubly-linked-list_4609682"
+  },
+  {
+    "topic-title": "Linked-List",
+    "subtopic-title": "Fundamentals (Doubly LL)",
+    "question-name": "Convert Array to Doubly Linked List",
+    "question-id": "practice-347",
+    "question-gfg": "https://www.geeksforgeeks.org/problems/create-a-doubly-linked-list-from-a-given-array/1",
+    "question-lc": "",
+    "question-cn": ""
+  },
+  {
+    "topic-title": "Linked-List",
+    "subtopic-title": "Fundamentals (Doubly LL)",
+    "question-name": "Delete Tail of Doubly Linked List",
+    "question-id": "practice-350",
+    "question-gfg": "",
+    "question-lc": "",
+    "question-cn": "https://www.naukri.com/code360/problems/delete-last-node-of-a-doubly-linked-list_8160469"
+  },
+  {
+    "topic-title": "Linked-List",
+    "subtopic-title": "Fundamentals (Doubly LL)",
+    "question-name": "Delete Kth Element of Doubly Linked List",
+    "question-id": "practice-349",
+    "question-gfg": "",
+    "question-lc": "",
+    "question-cn": "https://www.naukri.com/code360/problems/deletion-in-doubly-linked-list_4609672"
+  },
+  {
+    "topic-title": "Linked-List",
+    "subtopic-title": "Fundamentals (Doubly LL)",
+    "question-name": "Removing given node in Doubly Linked List",
+    "question-id": "practice-363",
+    "question-gfg": "",
+    "question-lc": "",
+    "question-cn": ""
+  },
+  {
+    "topic-title": "Linked-List",
+    "subtopic-title": "Fundamentals (Doubly LL)",
+    "question-name": "Insert node before head in Doubly Linked List",
+    "question-id": "practice-361",
+    "question-gfg": "https://www.geeksforgeeks.org/dsa/insert-a-node-at-frontbeginning-of-doubly-linked-list/",
+    "question-lc": "",
+    "question-cn": ""
+  },
+  {
+    "topic-title": "Linked-List",
+    "subtopic-title": "Fundamentals (Doubly LL)",
+    "question-name": "Insert node before tail in Doubly Linked List",
+    "question-id": "practice-362",
+    "question-gfg": "",
+    "question-lc": "",
+    "question-cn": "https://www.naukri.com/code360/problems/insert-at-end-of-doubly-linked-list_10491197"
+  },
+  {
+    "topic-title": "Linked-List",
+    "subtopic-title": "Fundamentals (Doubly LL)",
+    "question-name": "Insert node before (kth node) in Doubly Linked List",
+    "question-id": "practice-360",
+    "question-gfg": "",
+    "question-lc": "",
+    "question-cn": ""
+  },
+  {
+    "topic-title": "Linked-List",
+    "subtopic-title": "Fundamentals (Doubly LL)",
+    "question-name": "Insert before given node in Doubly Linked List",
+    "question-id": "practice-355",
+    "question-gfg": "https://www.geeksforgeeks.org/dsa/insert-a-node-before-a-given-node-in-doubly-linked-list/",
+    "question-lc": "",
+    "question-cn": ""
+  },
+  {
+    "topic-title": "Linked-List",
+    "subtopic-title": "Fundamentals (Doubly LL)",
+    "question-name": "Delete head of Doubly Linked List",
+    "question-id": "practice-348",
+    "question-gfg": "https://www.geeksforgeeks.org/problems/delete-head-of-doubly-linked-list/1",
+    "question-lc": "",
+    "question-cn": ""
   },
   {
     "topic-title": "Linked-List",
