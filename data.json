@@ -2322,22 +2322,58 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/minimum-window-subsequence_2181133"
   },
   {
-    "topic-title": "Step 11: Heaps [Learning, Medium, Hard Problems]",
-    "subtopic-title": "Step 11.1: Learning",
-    "question-name": "Introduction to Priority Queues usi\u2026",
-    "question-id": "intrdctintprirityqssingbinryhps",
+    "topic-title": "Heaps",
+    "subtopic-title": "Theory and Implementation",
+    "question-name": "Heaps (Theory Video)",
+    "question-id": "practice-1223",
     "question-gfg": "https://www.geeksforgeeks.org/problems/implementation-of-priority-queue-using-binary-heap/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/implement-a-priority-queue-_1743878"
   },
   {
-    "topic-title": "Step 11: Heaps [Learning, Medium, Hard Problems]",
-    "subtopic-title": "Step 11.1: Learning",
-    "question-name": "Min Heap and Max Heap Implementatio\u2026",
-    "question-id": "minhpndmxhpimplmnttin",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/convert-min-heap-to-max-heap-1666385109/1",
+    "topic-title": "Heaps",
+    "subtopic-title": "Theory and Implementation",
+    "question-name": "Heapify Algorithm",
+    "question-id": "practice-573",
+    "question-gfg": "",
     "question-lc": "",
-    "question-cn": "https://www.codingninjas.com/studio/problems/min-heap-implementation_5480527"
+    "question-cn": ""
+  },
+  {
+    "topic-title": "Heaps",
+    "subtopic-title": "Theory and Implementation",
+    "question-name": "Implement Min Heap",
+    "question-id": "practice-576",
+    "question-gfg": "https://www.geeksforgeeks.org/problems/min-heap-implementation/1",
+    "question-lc": "",
+    "question-cn": "https://www.naukri.com/code360/problems/build-min-heap_1171167"
+  },
+  {
+    "topic-title": "Heaps",
+    "subtopic-title": "Theory and Implementation",
+    "question-name": "Implement Max Heap",
+    "question-id": "practice-575",
+    "question-gfg": "https://www.geeksforgeeks.org/problems/max-heap-implementation/1",
+    "question-lc": "",
+    "question-cn": "https://www.naukri.com/code360/problems/build-heap_975375"
+  },
+  {
+    "topic-title": "Heaps",
+    "subtopic-title": "Theory and Implementation",
+    "question-name": "Build heap from a given Array",
+    "question-id": "practice-570",
+    "question-gfg": "https://www.geeksforgeeks.org/problems/heapify-the-vector--102013/1",
+    "question-lc": "",
+    "question-cn": ""
+  },
+  {
+    "topic-title": "Heaps",
+    "subtopic-title": "Theory and Implementation",
+    "question-name": "Heap Sort",
+    "question-id": "practice-574",
+    "question-gfg": "https://www.geeksforgeeks.org/problems/heap-sort/1",
+    "question-lc": "",
+    "question-cn": "https://www.naukri.com/code360/problems/heap-sort_1262153"
   },
   {
     "topic-title": "Heaps",
@@ -2365,15 +2401,6 @@
     "question-gfg": "https://www.geeksforgeeks.org/problems/k-largest-elements4206/1",
     "question-lc": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
     "question-cn": "https://www.codingninjas.com/codestudio/problems/k-largest-elements_796005"
-  },
-  {
-    "topic-title": "Step 11: Heaps [Learning, Medium, Hard Problems]",
-    "subtopic-title": "Step 11.2: Medium Problems",
-    "question-name": "Kth smallest element in an array [u\u2026",
-    "question-id": "kthsmllstlmntinnrrysprirityq",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/kth-smallest-element5635/1",
-    "question-lc": "",
-    "question-cn": "https://www.codingninjas.com/studio/problems/merge-k-sorted-arrays_975379"
   },
   {
     "topic-title": "Heaps",
