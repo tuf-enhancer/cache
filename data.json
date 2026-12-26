@@ -2412,40 +2412,13 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/non-overlapping-intervals_3169341"
   },
   {
-    "topic-title": "Step 13: Binary Trees [Traversals, Medium and Hard Problems]",
-    "subtopic-title": "Step 13.1: Traversals",
-    "question-name": "Introduction to Trees",
-    "question-id": "intrdctinttrs",
+    "topic-title": "Binary Trees",
+    "subtopic-title": "Theory/Traversals",
+    "question-name": "Introduction",
+    "question-id": "practice-1154",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/introduction-to-trees/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/number-of-nodes_8162204"
-  },
-  {
-    "topic-title": "Step 13: Binary Trees [Traversals, Medium and Hard Problems]",
-    "subtopic-title": "Step 13.1: Traversals",
-    "question-name": "Binary Tree Representation in C++",
-    "question-id": "binrytrrprsnttininc",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/binary-tree-representation/1",
-    "question-lc": "",
-    "question-cn": "https://www.codingninjas.com/codestudio/problems/create-binary-tree_8360671"
-  },
-  {
-    "topic-title": "Step 13: Binary Trees [Traversals, Medium and Hard Problems]",
-    "subtopic-title": "Step 13.1: Traversals",
-    "question-name": "Binary Tree Representation in Java",
-    "question-id": "binrytrrprsnttininjv",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/binary-tree-representation/1",
-    "question-lc": "",
-    "question-cn": "https://www.codingninjas.com/codestudio/problems/create-binary-tree_8360671"
-  },
-  {
-    "topic-title": "Step 13: Binary Trees [Traversals, Medium and Hard Problems]",
-    "subtopic-title": "Step 13.1: Traversals",
-    "question-name": "Binary Tree Traversals in Binary Tr\u2026",
-    "question-id": "binrytrtrvrslsinbinrytr",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/inorder-traversal/1",
-    "question-lc": "",
-    "question-cn": "https://www.codingninjas.com/codestudio/problems/tree-traversal_981269"
   },
   {
     "topic-title": "Binary Trees",
@@ -2484,51 +2457,13 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/zigzag-binary-tree-traversal_920532"
   },
   {
-    "topic-title": "Step 13: Binary Trees [Traversals, Medium and Hard Problems]",
-    "subtopic-title": "Step 13.1: Traversals",
-    "question-name": "Iterative Preorder Traversal of Bin\u2026",
-    "question-id": "itrtivprrdrtrvrslfbinrytr",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/preorder-traversal-iterative/1",
-    "question-lc": "https://leetcode.com/problems/binary-tree-preorder-traversal/",
-    "question-cn": "https://www.codingninjas.com/studio/problems/preorder-binary-tree_5948"
-  },
-  {
-    "topic-title": "Step 13: Binary Trees [Traversals, Medium and Hard Problems]",
-    "subtopic-title": "Step 13.1: Traversals",
-    "question-name": "Iterative Inorder Traversal of Bina\u2026",
-    "question-id": "itrtivinrdrtrvrslfbinrytr",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/inorder-traversal-iterative/1",
-    "question-lc": "https://leetcode.com/problems/binary-tree-inorder-traversal/",
-    "question-cn": "https://www.codingninjas.com/studio/problems/inorder-traversal_3839605"
-  },
-  {
-    "topic-title": "Step 13: Binary Trees [Traversals, Medium and Hard Problems]",
-    "subtopic-title": "Step 13.1: Traversals",
-    "question-name": "Post-order Traversal of Binary Tree using 2 stack",
-    "question-id": "pstrdrtrvrslfbinrytrsing2stck",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/postorder-traversal/1",
-    "question-lc": "https://leetcode.com/problems/binary-tree-postorder-traversal/",
-    "question-cn": "https://www.codingninjas.com/studio/problems/postorder-traversal_2035933"
-  },
-  {
-    "topic-title": "Step 13: Binary Trees [Traversals, Medium and Hard Problems]",
-    "subtopic-title": "Step 13.1: Traversals",
-    "question-name": "Post-order Traversal of Binary Tree using 1 stack",
-    "question-id": "pstrdrtrvrslfbinrytrsing1stck",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/postorder-traversal/1",
-    "question-lc": "https://leetcode.com/problems/binary-tree-postorder-traversal/",
-    "question-cn": "https://www.codingninjas.com/studio/problems/postorder-traversal_2035933"
-  },
-  {
-    "topic-title": "Step 13: Binary Trees [Traversals, Medium and Hard Problems]",
-    "subtopic-title": "Step 13.1: Traversals",
-    "question-name": "Preorder, Inorder, and Postorder Traversal in one Traversal",
-    "question-id": "prrdrinrdrndpstrdrtrvrslinntrvrsl",
-    "question-link2": "https://bit.ly/3T3oW9M",
-    "question-link3": "https://bit.ly/3T3oW9M",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/postorder-traversal-from-given-inorder-and-preorder-traversals/1",
+    "topic-title": "Binary Trees",
+    "subtopic-title": "Theory/Traversals",
+    "question-name": "Pre, Post, Inorder in one traversal",
+    "question-id": "practice-136",
+    "question-gfg": "https://www.geeksforgeeks.org/dsa/preorder-postorder-and-inorder-traversal-of-a-binary-tree-using-a-single-stack/",
     "question-lc": "",
-    "question-cn": "https://www.codingninjas.com/studio/problems/tree-traversals_981269"
+    "question-cn": "https://www.naukri.com/code360/campus/public/discussions/interview-problems/11973"
   },
   {
     "topic-title": "Binary Trees",
