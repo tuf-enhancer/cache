@@ -2844,49 +2844,22 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/counting-graphs_8357237"
   },
   {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.1: Learning",
-    "question-name": "Graph Representation | C++",
-    "question-id": "grphrprsnttinc",
+    "topic-title": "Graphs",
+    "subtopic-title": "Theory and traversals",
+    "question-name": "Traversal Techniques",
+    "question-id": "practice-529",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/print-adjacency-list-1587115620/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/creating-and-printing_1214551"
   },
   {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.1: Learning",
-    "question-name": "Graph Representation | Java",
-    "question-id": "grphrprsnttinjv",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/print-adjacency-list-1587115620/1",
-    "question-lc": "",
-    "question-cn": "https://www.codingninjas.com/studio/problems/creating-and-printing_1214551"
-  },
-  {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.1: Learning",
-    "question-name": "Connected Components | Logic Explan\u2026",
-    "question-id": "cnnctdcmpnntslgicxplntin",
+    "topic-title": "Graphs",
+    "subtopic-title": "Theory and traversals",
+    "question-name": "Connected Components",
+    "question-id": "practice-528",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/strongly-connected-components-kosarajus-algo/1",
     "question-lc": "https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/",
     "question-cn": "https://www.codingninjas.com/studio/problems/find-the-number-of-states_1377943"
-  },
-  {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.1: Learning",
-    "question-name": "BFS",
-    "question-id": "bfs",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/bfs-traversal-of-graph/1",
-    "question-lc": "",
-    "question-cn": "https://www.codingninjas.com/studio/problems/bfs-in-graph_973002"
-  },
-  {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.1: Learning",
-    "question-name": "DFS",
-    "question-id": "dfs",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/depth-first-traversal-for-a-graph/1",
-    "question-lc": "",
-    "question-cn": "https://www.codingninjas.com/studio/problems/dfs-traversal_630462"
   },
   {
     "topic-title": "Graphs",
@@ -3013,24 +2986,6 @@
     "question-gfg": "https://practice.geeksforgeeks.org/problems/topological-sort/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/topological-sorting_973003"
-  },
-  {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.3: Topo Sort and Problems",
-    "question-name": "Kahn's Algorithm",
-    "question-id": "khnslgrithm",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/topological-sort/1",
-    "question-lc": "",
-    "question-cn": "https://www.codingninjas.com/studio/problems/topological-sorting_973003"
-  },
-  {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.3: Topo Sort and Problems",
-    "question-name": "Cycle Detection in Directed Graph (\u2026",
-    "question-id": "cycldtctinindirctdgrphbfs",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1",
-    "question-lc": "",
-    "question-cn": "https://www.codingninjas.com/studio/problems/detect-cycle-in-a-directed-graph_1062626"
   },
   {
     "topic-title": "Graphs",
@@ -3204,22 +3159,13 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/data-stream-as-disjoint-intervals_1382362"
   },
   {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.5: MinimumSpanningTree/Disjoint Set and Problems",
-    "question-name": "Disjoint Set [Union by Size]",
-    "question-id": "disjintstninbysiz",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/disjoint-set-union-find/1",
-    "question-lc": "",
-    "question-cn": "https://www.codingninjas.com/studio/problems/data-stream-as-disjoint-intervals_1382362"
-  },
-  {
-    "topic-title": "Step 15: Graphs [Concepts & Problems]",
-    "subtopic-title": "Step 15.5: MinimumSpanningTree/Disjoint Set and Problems",
-    "question-name": "Kruskal's Algorithm",
-    "question-id": "krsklslgrithm",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/minimum-spanning-tree/1",
-    "question-lc": "",
-    "question-cn": "https://www.codingninjas.com/studio/problems/kruskal%E2%80%99s-minimum-spanning-tree-algorithm_1082553"
+    "topic-title": "Graphs",
+    "subtopic-title": "Minimum Spanning Tree",
+    "question-name": "Find the MST weight",
+    "question-id": "practice-517",
+    "question-gfg": "https://www.geeksforgeeks.org/problems/minimum-spanning-tree/1",
+    "question-lc": "https://leetcode.com/problems/connecting-cities-with-minimum-cost/",
+    "question-cn": "https://www.naukri.com/code360/problems/minimum-spanning-tree_631769"
   },
   {
     "topic-title": "Graphs",
