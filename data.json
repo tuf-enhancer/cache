@@ -3512,15 +3512,6 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/unique-paths-ii_977241"
   },
   {
-    "topic-title": "Step 16: Dynamic Programming [Patterns and Problems]",
-    "subtopic-title": "Step 16.3: 2D/3D DP and DP on Grids",
-    "question-name": "Minimum path sum in Grid (DP 10)",
-    "question-id": "minimmpthsmingriddp10",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/minimum-cost-path3833/1",
-    "question-lc": "https://leetcode.com/problems/minimum-path-sum/",
-    "question-cn": "https://www.codingninjas.com/studio/problems/minimum-path-sum_985349"
-  },
-  {
     "topic-title": "Dynamic Programming",
     "subtopic-title": "DP on grids",
     "question-name": "Triangle",
@@ -3539,19 +3530,19 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/maximum-path-sum-in-the-matrix_797998"
   },
   {
-    "topic-title": "Step 16: Dynamic Programming [Patterns and Problems]",
-    "subtopic-title": "Step 16.3: 2D/3D DP and DP on Grids",
-    "question-name": "3-d DP : Ninja and his friends (DP-\u2026",
-    "question-id": "3ddpninjndhisfrindsdp13",
+    "topic-title": "Dynamic Programming",
+    "subtopic-title": "DP on grids",
+    "question-name": "Cherry pickup II",
+    "question-id": "practice-296",
     "question-gfg": "https://www.geeksforgeeks.org/problems/chocolates-pickup/1",
-    "question-lc": "",
+    "question-lc": "https://leetcode.com/problems/cherry-pickup-ii/",
     "question-cn": "https://www.codingninjas.com/studio/problems/chocolate-pickup_3125885"
   },
   {
-    "topic-title": "Step 16: Dynamic Programming [Patterns and Problems]",
-    "subtopic-title": "Step 16.4: DP on Subsequences",
-    "question-name": "Subset sum equal to target (DP- 14)",
-    "question-id": "sbstsmqlttrgtdp14",
+    "topic-title": "Dynamic Programming",
+    "subtopic-title": "DP on subsequences",
+    "question-name": "Subset sum equals to target",
+    "question-id": "practice-323",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/subset-sum-problem-1611555638/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/subset-sum-equal-to-k_1550954"
@@ -3647,28 +3638,19 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/rod-cutting-problem_800284"
   },
   {
-    "topic-title": "Step 16: Dynamic Programming [Patterns and Problems]",
-    "subtopic-title": "Step 16.5: DP on Strings",
-    "question-name": "Longest Common Subsequence | (DP - \u2026",
-    "question-id": "lngstcmmnsbsqncdp25",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/longest-common-subsequence-1587115620/1",
+    "topic-title": "Dynamic Programming",
+    "subtopic-title": "DP on Strings",
+    "question-name": "Longest common subsequence",
+    "question-id": "practice-308",
+    "question-gfg": "https://www.geeksforgeeks.org/problems/longest-common-subsequence-1587115620/1",
     "question-lc": "https://leetcode.com/problems/longest-common-subsequence/",
-    "question-cn": "https://www.codingninjas.com/studio/problems/longest-common-subsequence_624879"
+    "question-cn": "https://www.codingninjas.com/studio/problems/longest-common-subsequence_1063255"
   },
   {
-    "topic-title": "Step 16: Dynamic Programming [Patterns and Problems]",
-    "subtopic-title": "Step 16.5: DP on Strings",
-    "question-name": "Print Longest Common Subsequence | \u2026",
-    "question-id": "printlngstcmmnsbsqncdp26",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/longest-common-subsequence-1587115620/1",
-    "question-lc": "",
-    "question-cn": "https://www.codingninjas.com/codestudio/problems/print-longest-common-subsequence_8416383"
-  },
-  {
-    "topic-title": "Step 16: Dynamic Programming [Patterns and Problems]",
-    "subtopic-title": "Step 16.5: DP on Strings",
-    "question-name": "Longest Common Substring | (DP - 27\u2026",
-    "question-id": "lngstcmmnsbstringdp27",
+    "topic-title": "Dynamic Programming",
+    "subtopic-title": "DP on Strings",
+    "question-name": "Longest common substring",
+    "question-id": "practice-309",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/longest-common-substring1452/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/longest-common-substring_1235207"
@@ -3809,19 +3791,10 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/printing-longest-increasing-subsequence_8360670"
   },
   {
-    "topic-title": "Step 16: Dynamic Programming [Patterns and Problems]",
-    "subtopic-title": "Step 16.7: DP on LIS",
-    "question-name": "Longest Increasing Subsequence |(DP\u2026",
-    "question-id": "lngstincrsingsbsqncdp43",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/longest-increasing-subsequence-1587115620/1",
-    "question-lc": "",
-    "question-cn": "https://www.codingninjas.com/studio/problems/longest-increasing-subsequence_630459"
-  },
-  {
-    "topic-title": "Step 16: Dynamic Programming [Patterns and Problems]",
-    "subtopic-title": "Step 16.7: DP on LIS",
-    "question-name": "Largest Divisible Subset|(DP-44)",
-    "question-id": "lrgstdivisiblsbstdp44",
+    "topic-title": "Dynamic Programming",
+    "subtopic-title": "LIS",
+    "question-name": "Largest Divisible Subset",
+    "question-id": "practice-603",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/largest-divisible-subset--170643/1",
     "question-lc": "https://leetcode.com/problems/largest-divisible-subset/",
     "question-cn": "https://www.codingninjas.com/studio/problems/divisible-set_3754960"
@@ -3836,10 +3809,10 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/longest-string-chain_3752111"
   },
   {
-    "topic-title": "Step 16: Dynamic Programming [Patterns and Problems]",
-    "subtopic-title": "Step 16.7: DP on LIS",
-    "question-name": "Longest Bitonic Subsequence |(DP-46\u2026",
-    "question-id": "lngstbitnicsbsqncdp46",
+    "topic-title": "Dynamic Programming",
+    "subtopic-title": "LIS",
+    "question-name": "Longest Bitonic Subsequence",
+    "question-id": "practice-633",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/longest-bitonic-subsequence0824/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/longest-bitonic-sequence_1062688"
@@ -3906,15 +3879,6 @@
     "question-gfg": "https://practice.geeksforgeeks.org/problems/partition-array-for-maximum-sum/1",
     "question-lc": "https://leetcode.com/problems/partition-array-for-maximum-sum/",
     "question-cn": "https://www.codingninjas.com/studio/problems/partition-array-for-maximum-sum_3755255"
-  },
-  {
-    "topic-title": "Step 16: Dynamic Programming [Patterns and Problems]",
-    "subtopic-title": "Step 16.9: DP on Squares",
-    "question-name": "Maximum Rectangle Area with all 1's\u2026",
-    "question-id": "mximmrctnglrwithll1sdp55",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/max-rectangle/1",
-    "question-lc": "https://leetcode.com/problems/maximal-rectangle/",
-    "question-cn": ""
   },
   {
     "topic-title": "Dynamic Programming",
