@@ -1721,65 +1721,29 @@
   {
     "topic-title": "Bit Manipulation",
     "subtopic-title": "Problems",
+    "question-name": "Single Number - II",
+    "question-id": "practice-144",
+    "question-gfg": "https://www.geeksforgeeks.org/problems/find-element-occuring-once-when-all-other-are-present-thrice/1",
+    "question-lc": "https://leetcode.com/problems/single-number-ii/",
+    "question-cn": "https://www.naukri.com/code360/problems/element-that-appears-once_1092888"
+  },
+  {
+    "topic-title": "Bit Manipulation",
+    "subtopic-title": "Problems",
+    "question-name": "Single Number - III",
+    "question-id": "practice-145",
+    "question-gfg": "https://www.geeksforgeeks.org/problems/finding-the-numbers0215/1",
+    "question-lc": "https://leetcode.com/problems/single-number-iii/",
+    "question-cn": "https://www.naukri.com/code360/problems/two-non-repeating-elements_704683"
+  },
+  {
+    "topic-title": "Bit Manipulation",
+    "subtopic-title": "Problems",
     "question-name": "XOR of numbers in a given range",
     "question-id": "practice-146",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/find-xor-of-numbers-from-l-to-r/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/l-to-r-xor_8160412"
-  },
-  {
-    "topic-title": "Step 8: Bit Manipulation [Concepts & Problems]",
-    "subtopic-title": "Step 8.2: Interview Problems",
-    "question-name": "Find the two numbers appearing odd \u2026",
-    "question-id": "findthtwnmbrsppringddnmbrftims",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/two-numbers-with-odd-occurrences5846/1",
-    "question-lc": "",
-    "question-cn": "https://www.codingninjas.com/studio/problems/two-numbers-with-odd-occurrences_8160466"
-  },
-  {
-    "topic-title": "Step 8: Bit Manipulation [Concepts & Problems]",
-    "subtopic-title": "Step 8.3: Advanced Maths",
-    "question-name": "Print Prime Factors of a Number",
-    "question-id": "printprimfctrsfnmbr",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/prime-factors5052/1",
-    "question-lc": "",
-    "question-cn": "https://www.codingninjas.com/studio/problems/prime-factorisation_1760849"
-  },
-  {
-    "topic-title": "Step 8: Bit Manipulation [Concepts & Problems]",
-    "subtopic-title": "Step 8.3: Advanced Maths",
-    "question-name": "All Divisors of a Number",
-    "question-id": "lldivisrsfnmbr",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/all-divisors-of-a-number/1",
-    "question-lc": "",
-    "question-cn": "https://www.codingninjas.com/studio/problems/print-all-divisors-of-a-number_1164188"
-  },
-  {
-    "topic-title": "Step 8: Bit Manipulation [Concepts & Problems]",
-    "subtopic-title": "Step 8.3: Advanced Maths",
-    "question-name": "Sieve of Eratosthenes",
-    "question-id": "sivfrtsthns",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/sieve-of-eratosthenes5242/1",
-    "question-lc": "https://leetcode.com/problems/count-primes/",
-    "question-cn": "https://www.codingninjas.com/studio/problems/prime-factorisation_1760849"
-  },
-  {
-    "topic-title": "Step 8: Bit Manipulation [Concepts & Problems]",
-    "subtopic-title": "Step 8.3: Advanced Maths",
-    "question-name": "Find Prime Factorisation of a Numbe\u2026",
-    "question-id": "findprimfctristinfnmbrsingsiv",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/prime-factors5052/1",
-    "question-lc": "",
-    "question-cn": "https://www.codingninjas.com/studio/problems/prime-factorisation_1760849"
-  },
-  {
-    "topic-title": "Step 8: Bit Manipulation [Concepts & Problems]",
-    "subtopic-title": "Step 8.3: Advanced Maths",
-    "question-name": "Power(n, x)",
-    "question-id": "pwrnx",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/power-of-numbers-1587115620/1",
-    "question-lc": "https://leetcode.com/problems/powx-n/",
-    "question-cn": "https://www.codingninjas.com/studio/problems/power-of-numbers_8157729"
   },
   {
     "topic-title": "Step 9: Stack and Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]",
