@@ -630,19 +630,19 @@
     "question-cn": "https://www.codingninjas.com/codestudio/problems/4sum_5713771"
   },
   {
-    "topic-title": "Step 3: Solve Problems on Arrays [Easy -> Medium -> Hard]",
-    "subtopic-title": "Step 3.3: Hard",
-    "question-name": "Largest Subarray with 0 Sum",
-    "question-id": "lrgstsbrrywith0sm",
+    "topic-title": "Hashing",
+    "subtopic-title": "FAQs",
+    "question-name": "Largest Subarray with Sum 0",
+    "question-id": "practice-605",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/largest-subarray-with-0-sum/1",
-    "question-lc": "",
+    "question-lc": "https://leetcode.com/problems/maximum-size-subarray-sum-equals-k/",
     "question-cn": "https://www.codingninjas.com/codestudio/problems/longest-subarray-with-zero-sum_6783450"
   },
   {
-    "topic-title": "Step 3: Solve Problems on Arrays [Easy -> Medium -> Hard]",
-    "subtopic-title": "Step 3.3: Hard",
-    "question-name": "Count number of subarrays with give\u2026",
-    "question-id": "cntnmbrfsbrryswithgivnxrk",
+    "topic-title": "Hashing",
+    "subtopic-title": "FAQs",
+    "question-name": "Count subarrays with given xor K",
+    "question-id": "practice-562",
     "question-gfg": "https://www.geeksforgeeks.org/problems/count-subarray-with-given-xor/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/codestudio/problems/subarrays-with-xor-k_6826258"
@@ -1008,10 +1008,37 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/reverse-words-in-a-string_696444"
   },
   {
-    "topic-title": "Step 5: Strings [Basic and Medium]",
-    "subtopic-title": "Step 5.1: Basic and Easy String Problems",
-    "question-name": "Largest odd number in a string",
-    "question-id": "lrgstddnmbrinstring",
+    "topic-title": "Hashing",
+    "subtopic-title": "Theory",
+    "question-name": "Basic Hashing",
+    "question-id": "practice-1203",
+    "question-gfg": "https://www.geeksforgeeks.org/dsa/practice-problems-on-hashing/",
+    "question-lc": "https://www.geeksforgeeks.org/dsa/practice-problems-on-hashing/",
+    "question-cn": ""
+  },
+  {
+    "topic-title": "Hashing",
+    "subtopic-title": "FAQs",
+    "question-name": "Longest Consecutive Sequence in an Array",
+    "question-id": "practice-563",
+    "question-gfg": "https://www.geeksforgeeks.org/problems/longest-consecutive-subsequence2449/1",
+    "question-lc": "https://leetcode.com/problems/longest-consecutive-sequence/",
+    "question-cn": "https://www.naukri.com/code360/problems/longest-consecutive-sequence_759408"
+  },
+  {
+    "topic-title": "Hashing",
+    "subtopic-title": "FAQs",
+    "question-name": "Longest subarray with sum K",
+    "question-id": "practice-564",
+    "question-gfg": "https://www.geeksforgeeks.org/problems/longest-sub-array-with-sum-k0809/1",
+    "question-lc": "https://leetcode.com/problems/maximum-size-subarray-sum-equals-k/",
+    "question-cn": "https://www.naukri.com/code360/problems/longest-subarray-with-sum-k_6682399"
+  },
+  {
+    "topic-title": "Beginner Problems",
+    "subtopic-title": "Basic Strings",
+    "question-name": "Largest Odd Number in a String",
+    "question-id": "practice-394",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/largest-odd-number-in-string/1",
     "question-lc": "https://leetcode.com/problems/largest-odd-number-in-string/",
     "question-cn": ""
