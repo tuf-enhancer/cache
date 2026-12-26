@@ -225,10 +225,10 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/factorial-numbers-not-greater-than-n_8365435"
   },
   {
-    "topic-title": "Step 1: Learn the basics",
-    "subtopic-title": "Step 1.5: Learn Basic Recursion",
+    "topic-title": "Beginner Problems",
+    "subtopic-title": "Basic Arrays",
     "question-name": "Reverse an array",
-    "question-id": "rvrsnrry",
+    "question-id": "practice-342",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/reverse-array-in-groups0255/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/reverse-an-array_8365444"
@@ -414,10 +414,10 @@
     "question-cn": "https://www.codingninjas.com/codestudio/problems/linear-search_6922070"
   },
   {
-    "topic-title": "Step 3: Solve Problems on Arrays [Easy -> Medium -> Hard]",
-    "subtopic-title": "Step 3.1: Easy",
-    "question-name": "Find the Union",
-    "question-id": "findthnin",
+    "topic-title": "Arrays",
+    "subtopic-title": "Logic Building",
+    "question-name": "Union of two sorted arrays",
+    "question-id": "practice-48",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/union-of-two-arrays3538/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/codestudio/problems/sorted-array_6613259"
@@ -432,10 +432,10 @@
     "question-cn": "https://www.naukri.com/code360/problems/missing-number_6680467"
   },
   {
-    "topic-title": "Step 3: Solve Problems on Arrays [Easy -> Medium -> Hard]",
-    "subtopic-title": "Step 3.1: Easy",
+    "topic-title": "Arrays",
+    "subtopic-title": "Fundamentals",
     "question-name": "Maximum Consecutive Ones",
-    "question-id": "mximmcnsctivns",
+    "question-id": "practice-42",
     "question-gfg": "https://www.geeksforgeeks.org/problems/longest-consecutive-1s-1587115620/1",
     "question-lc": "https://leetcode.com/problems/max-consecutive-ones/",
     "question-cn": "https://www.codingninjas.com/codestudio/problems/traffic_6682625"
@@ -648,19 +648,10 @@
     "question-cn": "https://www.codingninjas.com/codestudio/problems/subarrays-with-xor-k_6826258"
   },
   {
-    "topic-title": "Step 3: Solve Problems on Arrays [Easy -> Medium -> Hard]",
-    "subtopic-title": "Step 3.3: Hard",
-    "question-name": "Merge Overlapping Subintervals",
-    "question-id": "mrgvrlppingsbintrvls",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/overlapping-intervals--170633/1",
-    "question-lc": "https://leetcode.com/problems/merge-intervals/",
-    "question-cn": "https://www.codingninjas.com/codestudio/problems/merge-all-overlapping-intervals_6783452"
-  },
-  {
-    "topic-title": "Step 3: Solve Problems on Arrays [Easy -> Medium -> Hard]",
-    "subtopic-title": "Step 3.3: Hard",
-    "question-name": "Merge two sorted arrays without ext\u2026",
-    "question-id": "mrgtwsrtdrryswithtxtrspc",
+    "topic-title": "Arrays",
+    "subtopic-title": "FAQs (Hard)",
+    "question-name": "Merge two sorted arrays without extra space",
+    "question-id": "practice-25",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/merge-two-sorted-arrays-1587115620/1",
     "question-lc": "https://leetcode.com/problems/merge-sorted-array/",
     "question-cn": "https://www.codingninjas.com/codestudio/problems/merge-two-sorted-arrays-without-extra-space_6898839"
