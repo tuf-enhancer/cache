@@ -279,10 +279,10 @@
     "question-cn": "https://www.codingninjas.com/studio/problems/k-most-occurrent-numbers_625382"
   },
   {
-    "topic-title": "Step 2: Learn Important Sorting Techniques",
-    "subtopic-title": "Step 2.1: Sorting-I",
+    "topic-title": "Sorting",
+    "subtopic-title": "Algorithms",
     "question-name": "Selection Sort",
-    "question-id": "slctinsrt",
+    "question-id": "practice-947",
     "question-gfg": "https://practice.geeksforgeeks.org/problems/selection-sort/1",
     "question-lc": "",
     "question-cn": "https://www.codingninjas.com/studio/problems/selection-sort_624469"
@@ -997,15 +997,6 @@
     "question-gfg": "https://practice.geeksforgeeks.org/problems/outermost-parentheses/1",
     "question-lc": "https://leetcode.com/problems/remove-outermost-parentheses/",
     "question-cn": "https://www.codingninjas.com/codestudio/problems/maximum-nesting-depth-of-the-parentheses_8144741"
-  },
-  {
-    "topic-title": "Step 5: Strings [Basic and Medium]",
-    "subtopic-title": "Step 5.1: Basic and Easy String Problems",
-    "question-name": "Reverse words in a given string / P\u2026",
-    "question-id": "rvrswrdsingivnstringplindrmchck",
-    "question-gfg": "https://practice.geeksforgeeks.org/problems/reverse-words-in-a-given-string5459/1",
-    "question-lc": "https://leetcode.com/problems/reverse-words-in-a-string/",
-    "question-cn": "https://www.codingninjas.com/studio/problems/reverse-words-in-a-string_696444"
   },
   {
     "topic-title": "Hashing",
@@ -4066,6 +4057,33 @@
     "question-gfg": "https://practice.geeksforgeeks.org/problems/count-palindromic-subsequences/1",
     "question-lc": "https://leetcode.com/problems/count-palindromic-subsequences/",
     "question-cn": "https://www.codingninjas.com/studio/problems/count-palindromic-subsequences_1062696"
+  },
+  {
+    "topic-title": "Maths",
+    "subtopic-title": "Sieve of Eratosthenes",
+    "question-name": "Print all primes till N",
+    "question-id": "practice-653",
+    "question-gfg": "https://www.geeksforgeeks.org/dsa/print-all-prime-numbers-less-than-or-equal-to-n/",
+    "question-lc": "",
+    "question-cn": "https://www.naukri.com/code360/problems/all-prime-numbers-less-than-or-equal-to-n_1214958"
+  },
+  {
+    "topic-title": "Maths",
+    "subtopic-title": "Sieve of Eratosthenes",
+    "question-name": "Prime factorisation of a Number",
+    "question-id": "practice-652",
+    "question-gfg": "https://www.geeksforgeeks.org/problems/prime-factorization/1",
+    "question-lc": "",
+    "question-cn": ""
+  },
+  {
+    "topic-title": "Maths",
+    "subtopic-title": "Sieve of Eratosthenes",
+    "question-name": "Count primes in range L to R",
+    "question-id": "practice-651",
+    "question-gfg": "https://www.geeksforgeeks.org/problems/find-prime-numbers-in-a-range4718/1",
+    "question-lc": "https://leetcode.com/problems/count-primes/",
+    "question-cn": "https://www.naukri.com/code360/problems/prime-factorisation_1760849"
   },
   {
     "topic-title": "Striver's SDE Sheet",
